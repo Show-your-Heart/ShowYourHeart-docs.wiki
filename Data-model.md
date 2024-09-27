@@ -4,4 +4,4 @@ http://jgraph.github.io/drawio-github/edit-diagram.html?repo=Show-your-Heart/Sho
 
 https://app.diagrams.net/?mode=github#HShow-your-Heart%2FShowYourHeart%2Fmain%2FUntitled%20Diagram.drawio
 
-![Alt text here](ShowYourHeart/blob/main/XES-SB.svg)
+![Alt text here](blob/main/XES-SB.svg)
