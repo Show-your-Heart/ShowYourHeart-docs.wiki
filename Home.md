@@ -17,7 +17,7 @@ What is the status of the tool and the timeline of new developments?
 
 Process map
 
-Data model
+Data model ([link](https://github.com/Show-your-Heart/ShowYourHeart/wiki/Data-model))
 
 User stories
 
