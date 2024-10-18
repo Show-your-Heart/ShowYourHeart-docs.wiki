@@ -7,10 +7,12 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 
 ## Current process deliverable diagram of the XES Social Balance
 
+The following model is the result of reverse engineering the process and data model of the XES Social Balance, based on several years of advisory work for the XES Social Balance Committee, and an analysis of the documentation of the method and the Show your Heart tool. 
+
 ![Process deliverable diagram of the Show your Heart](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/XES-SB.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FXES-SB.svg)
 
-Note that the diagram might not be 100% accurate and therefore does not represent the exact current processes. Also, the class diagram is not the same as the current SQL schema of Show your Heart.
+Note that the diagram might not be 100% accurate and therefore it does not represent the exact processes currently followed by the XES Social Balance technical staff. Also, the class diagram is not the same as the current SQL schema of Show your Heart.
 
 ## The openESEA metamodel
 
