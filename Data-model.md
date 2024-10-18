@@ -20,10 +20,11 @@ The openESEA metamodel is a reference model that generalises the information str
 
 [![Introduction to the openESEA metamodel](https://img.youtube.com/vi/e62Op2NPf98/0.jpg)](https://www.youtube.com/watch?v=e62Op2NPf98 "Introduction to the openESEA metamodel")
 
+Find below the latest version of the openESEA metamodel. The description of each metaclass can be found in this [technical report](https://arxiv.org/abs/2205.15279)
 
 ![openESEA metamodel v4](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEA-metamodel-v4.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FopenESEA-metamodel-v4.svg)
 
-The description of each metaclass can be found in this [technical report](https://arxiv.org/abs/2205.15279)
+
 
 
