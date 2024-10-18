@@ -12,7 +12,7 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 
 Note that the diagram might not be 100% accurate and therefore does not represent the exact current processes. Also, the class diagram is not the same as the current SQL schema of Show your Heart.
 
-## The openESEA metamodel
+## The openESEA metamodel
 
 The openESEA metamodel is a reference model that generalises the information structure of many ESG accounting methods. 
 
