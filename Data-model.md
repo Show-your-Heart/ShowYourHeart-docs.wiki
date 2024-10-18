@@ -16,7 +16,10 @@ Note that the diagram might not be 100% accurate and therefore it does not repre
 
 ## The openESEA metamodel
 
-The openESEA metamodel is a reference model that generalises the information structure of many ESG accounting methods. 
+The openESEA metamodel is a reference model that generalises the information structure of many ESG accounting methods. See an introduction to this metamodel in the following video.
+
+[![Introduction to the openESEA metamodel](//img.youtube.com/vi/e62Op2NPf98/0.jpg)](//www.youtube.com/watch?v=e62Op2NPf98 "Introduction to the openESEA metamodel")
+ 
 
 ![openESEA metamodel v4](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEA-metamodel-v4.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FopenESEA-metamodel-v4.svg)
