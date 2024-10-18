@@ -25,6 +25,12 @@ Find below the latest version of the openESEA metamodel. The description of each
 ![openESEA metamodel v4](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEA-metamodel-v4.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FopenESEA-metamodel-v4.svg)
 
+The openESEA metamodel is one of the elements of the openESEA framework. Find an overview below.
+
+![openESEA metamodel v4](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEA-framework-overview.png?)
+
+
+
 
 
 
