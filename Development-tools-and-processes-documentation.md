@@ -45,7 +45,7 @@ Now you can connect to the container's shell and run
 
 `python manage.py migrate`
 
-This will also run a Django "post migration signal" that will create an initial superuser.
+Within the migrations that will run, some are data migrations, and one of them (`0002_data_superuser.py`) will create an initial superuser using the `SUPERUSER_EMAIL` and `SUPERUSER_PASSWORD` settings, as explained [here](https://github.com/Show-your-Heart/ShowYourHeart/blob/main/README.md#commands).
 
 After that you might want to populate your database with some sample data and users.
 
@@ -78,4 +78,9 @@ For those models using that `BaseModel`, extend `project.admin.ModelAdmin`. Chec
 
 ## User roles and permissions approach
 
+Superuser accounts are reserved for developers. That way we can include sections in the admin panel that could be dangerous for users to change and protect data that we are setting programmatically. i.e. the user Groups.
 
+We (developers) want to make sure that we can design the user roles by creating specific user groups (which triggered in the post migration signal in `apps.users.signals.py`).
+Therefore, any change in the user Groups needs to be included in this script. Check the file for more information about how to do it.
+
+Meaning that **permission groups should never be edited in the admin panel in production**, and outside production it only make sense doing it temporarily for testing purposes.
