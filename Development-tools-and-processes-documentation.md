@@ -83,6 +83,13 @@ For those models using `BaseModel`, extend `project.admin.ModelAdmin`. Check `pr
 Superuser accounts are reserved for developers. That way we can include sections in the admin panel that could be dangerous for users to change and protect data that we are setting programmatically. i.e. the user Groups.
 
 We (developers) want to make sure that we can design the user roles by creating specific user groups (which triggered in the post migration signal in `apps.users.signals.py`).
-Therefore, any change in the user Groups needs to be included in this script. Check the file for more information about how to do it.
+Therefore, **any change in the permission Groups needs to be included in this script**. Check the file for more information about how to do it.
 
 Meaning that **permission groups should never be edited in the admin panel in production**, and outside production it only make sense doing it temporarily for testing purposes.
+
+For that reason it's not a good practice to use the superuser account when developing. Instead, you must use each of the different user roles to make sure that your changes will work fine for each or them. That's the main reason the `loaddevdata` command creates an Administrator user.
+
+**Whenever a new user role is needed, you must edit the `loaddevdata` command to include it.**
+
+
+
