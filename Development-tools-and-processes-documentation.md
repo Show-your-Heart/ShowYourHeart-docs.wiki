@@ -4,7 +4,56 @@
 
 The instructions for setting up a development environment are described in the app's [README](https://github.com/Show-your-Heart/ShowYourHeart/blob/main/README.md#local-environment-setup-for-development).
 
+# Necessary steps when pulling an updated version in your development environment
 
+When you pull new changes, they'll often come with changes in the database structure, the environment settings, the Docker image and/or the python dependencies.
+
+These are the steps to make sure you can run the app correctly again:
+
+## Update the .env
+
+It's not common that updating the .env is needed, and it will help everyone for whoever publishes a change affecting the .env to remind the rest of the team.
+Nonetheless, check if there's any change in the `.env.example` file and update accordingly.
+
+## Delete the Postgres container so the database will be recreated
+
+Prior to deploying the app in production we'll keep resetting the migration files by deleting them and running `makemigrations`.
+That will let us reach 1.0.0 with every app having the `0001_initial` migration + the any manually written data migration.
+This reset is often done at the end of a development iteration, but it can happen in the middle of it, i.e. when 2 developers change the databases and then need to marge their changes.
+
+For that reason, just running `migrate` might not work.
+
+In `/docker` folder, first remove the docker containers:
+
+`docker compose down`
+
+Then re-start them, which normally is...
+
+`docker compose up`
+
+...but you'd rather re-build the docker image first, as explained in the next point.
+
+## Re-build the Docker image
+
+If any change was made to the `Dockerfile` file or in the project's dependencies (which are in `pyproject.toml`), you need to either first build the image again with `docker build`, or directly from the docker compose command, with:
+
+`docker compose up --build`
+
+## Run migrations and other start-up commands
+
+Now you can connect to the container's shell and run
+
+`python manage.py migrate`
+
+This will also run a Django "post migration signal" that will create an initial superuser.
+
+After that you might want to populate your database with some sample data and users.
+
+The command for it is:
+
+`python manage.py loaddevdata`
+
+Check the [Commands](https://github.com/Show-your-Heart/ShowYourHeart/blob/main/README.md#commands) documentation to learn more about it.
 
 # Development manual
 
@@ -27,6 +76,6 @@ The way codi-cooperatiu-internal-tools replaces the form's renderization is by m
 
 For those models using that `BaseModel`, extend `project.admin.ModelAdmin`. Check `project.admin.ModelAdminMixin` to see the features that come with it.
 
-
+## User roles and permissions approach
 
 
