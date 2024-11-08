@@ -18,7 +18,7 @@ Nonetheless, check if there's any change in the `.env.example` file and update a
 ## Delete the Postgres container so the database will be recreated
 
 Prior to deploying the app in production we'll keep resetting the migration files by deleting them and running `makemigrations`.
-That will let us reach 1.0.0 with every app having the `0001_initial` migration + the any manually written data migration.
+That will let us reach 1.0.0 with every app having only the `0001_initial` migration + the any manually written data migration.
 This reset is often done at the end of a development iteration, but it can happen in the middle of it, i.e. when 2 developers change the databases and then need to marge their changes.
 
 For that reason, just running `migrate` might not work.
