@@ -18,8 +18,8 @@ Nonetheless, check if there's any change in the `.env.example` file and update a
 ## Delete the Postgres container so the database will be recreated
 
 Prior to deploying the app in production we'll keep resetting the migration files by deleting them and running `makemigrations`.
-That will let us reach 1.0.0 with every app having only the `0001_initial` migration + the any manually written data migration.
-This reset is often done at the end of a development iteration, but it can happen in the middle of it, i.e. when 2 developers change the databases and then need to marge their changes.
+That will let us reach 1.0.0 with every app having only the `0001_initial` migration plus any manually written data migration.
+This reset is often done at the end of a development iteration, but it can happen in the middle of it, i.e. when 2 developers change the databases and then need to merge their changes.
 
 For that reason, just running `migrate` might not work.
 
@@ -38,6 +38,8 @@ Then re-start them, which normally is...
 If any change was made to the `Dockerfile` file or in the project's dependencies (which are in `pyproject.toml`), you need to either first build the image again with `docker build`, or directly from the docker compose command, with:
 
 `docker compose up --build`
+
+The build process will also run `npm install`. Please read the [Dockerfile](https://github.com/Show-your-Heart/ShowYourHeart/blob/main/docker/Dockerfile) for more information.
 
 ## Run migrations and other start-up commands
 
@@ -74,7 +76,7 @@ The way codi-cooperatiu-internal-tools replaces the form's renderization is by m
 
 ## Registering models in the admin panel
 
-For those models using that `BaseModel`, extend `project.admin.ModelAdmin`. Check `project.admin.ModelAdminMixin` to see the features that come with it.
+For those models using `BaseModel`, extend `project.admin.ModelAdmin`. Check `project.admin.ModelAdminMixin` to see the features that come with it.
 
 ## User roles and permissions approach
 
