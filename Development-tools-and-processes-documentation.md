@@ -166,5 +166,10 @@ For that reason it's not a good practice to use the superuser account when devel
 
 **Whenever a new user role is needed, you must edit the `loaddevdata` command to include it.**
 
+## Working with templates
+
+Normally in Django projects the templates are stored in each app's folder. Instead of that, we're centralizing all the templates in the `src/templates` folder.
+Inside this folder, please create sub-folders for each app, section, components, etc. to keep it well organized.
+
 
 
