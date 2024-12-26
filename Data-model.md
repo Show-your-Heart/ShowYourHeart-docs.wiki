@@ -2,10 +2,10 @@
 <meta http-equiv='expires' content='0'> 
 <meta http-equiv='pragma' content='no-cache'>
 
-# Readme file
+# Data model
 Herein, we specify using diagrams and text, the data elements and relationships among them. 
 
-## Current process deliverable diagram of the XES Social Balance
+## Current database of Show your Heart v1
 
 The following video presents an overview of the the database of Show your Heart v1. 
 
