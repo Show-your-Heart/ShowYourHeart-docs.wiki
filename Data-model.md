@@ -2,6 +2,8 @@
 <meta http-equiv='expires' content='0'> 
 <meta http-equiv='pragma' content='no-cache'>
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CdIfT1yv358?si=ohiShnf07s-9NjD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 # Readme file
 Herein, we specify using diagrams and text, the data elements and relationships among them. 
 
