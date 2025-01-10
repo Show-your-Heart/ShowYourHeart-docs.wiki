@@ -7,6 +7,8 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 
 ## Current database of Show your Heart v1
 
+Find here the graphical model of the current database of Show your Heart v1 ([link](https://html-preview.github.io/?url=https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/ensenya_el_cor.html))
+
 The following video presents an overview of the the database of Show your Heart v1. 
 
 [![Overview of the database of Show your Heart v1](https://img.youtube.com/vi/CdIfT1yv358/0.jpg)](https://www.youtube.com/watch?v=CdIfT1yv358 "Overview of the database of Show your Heart v1")
