@@ -1,7 +1,7 @@
 These are types of users that can log into the tool and use its functionality:
 * Super administrators work for the governing organisation. They have permissions to use all functionalities of the tool, and they also are responsible for:
 
-** Managing the master data (e.g. legal entity types, industry sectors).
+* * Managing the master data (e.g. legal entity types, industry sectors).
         ◦ Maintaining the core set of indicators.
         ◦ Curating the complete set of indicators defined within the tool.
         ◦ Specifying ESG accounting methods in the tool, based on the definitions provided by the Network administrators.
