@@ -27,3 +27,8 @@ Let’s keep in mind that the tool will support two types of impact measurement 
 We will generalise both types of methods as Impact measurement methods, and both types of users as Impact managers. But in this version we only use ESG accounting and ESG accountant for the sake of simplicity.
 
 Additionally, there will be another role when we implement auditing functionality:
+* Auditors are professionals who are entitled to verify the accuracy of impact report ESG account data. They can either be certified freelancers, members of a consultancy or auditing firm, or technical staff of a network of social and solidarity economy in charge of this duty. They are responsible for:
+  * Identifying data within an ESG account that are either outliers or suspicious or error or fraud.
+  * Requesting supporting evidence to ESG accountants when necessary.
+  * Requesting the correction of data that is not accurate.
+  * Providing a statement of assurance when necessary.
