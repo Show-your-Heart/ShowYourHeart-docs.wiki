@@ -2,11 +2,11 @@ The following list presents the main, coarse-grained business processes of Show 
 
 * **[USE. User management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/USE.-User-management)**: defining users and their permissions; perhaps it could subsume the management of networks.
 * **[ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management)**: organisations register and request applying a method offered by a network. 
-* **MAS. Management of master data**: examples of master data are legal entity types and industry sectors; it could also include defining the email templates related to organisation registration.
-* **NET. Management of networks**: defining the networks that are using the tool.
-* **EMA. Management of email templates**: defining of the email templates that are used to send messages to the users.
-* **ORG. Management of organisations**: registration and maintenance of organisational data.
+* **MAS. Master data management**: examples of master data are legal entity types and industry sectors; it could also include defining the email templates related to organisation registration.
+* **NET. Network management**: defining the networks that are using the tool.
+* **EMA. Email template management**: defining of the email templates that are used to send messages to the users.
+* **ORG. Organisation management**: registration and maintenance of organisational data.
 * **MET. ESG accounting method management**: definition of ESG accounting methods; i.e. topics, indicators, validation rules, surveys.
-* **CAM. Management of campaigns**: defining, opening, closing ESG accounting campaigns.
+* **[CAM. Campaign management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/CAM.-Campaign-management)**: defining, opening, closing ESG accounting campaigns.
 * **ACC. ESG accounting by organisations**: filling in single-stakeholder surveys, deploying multiple-stakeholder surveys, etc.
 * **AUD. Auditing of ESG accounts**: verifying that the data of a given ESG account is accurate.
