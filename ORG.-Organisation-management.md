@@ -5,7 +5,7 @@
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
 
-# ORG.01. Accountant attempts to register and requests using method(s)
+# ORG.01. ESG accountant attempts to register and requests using method(s)
 
 
 ![**ORG. Organisation management** process model](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
