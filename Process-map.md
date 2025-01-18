@@ -8,5 +8,5 @@ The following list presents the main, coarse-grained business processes of Show 
 * **ORG. Organisation management**: registration and maintenance of organisational data.
 * **MET. ESG accounting method management**: definition of ESG accounting methods; i.e. topics, indicators, validation rules, surveys.
 * **[CAM. Campaign management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/CAM.-Campaign-management)**: defining, opening, closing ESG accounting campaigns.
-* **ACC. ESG accounting by organisations**: filling in single-stakeholder surveys, deploying multiple-stakeholder surveys, etc.
+* **[ACC. ESG accounting by organisations](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ACC.-ESG-accounting-by-organisations)**: the lifecycle of the ESG accounts; that is, filling in single-stakeholder surveys, deploying multiple-stakeholder surveys, technical validation, evaluation, etc.
 * **AUD. Auditing of ESG accounts**: verifying that the data of a given ESG account is accurate.
