@@ -16,11 +16,32 @@
 </head>
 <body lang="en-GB" dir="ltr"><div id="meta-origin" data-coolorigin="https%3A%2F%2Fofi.pangea.org%2Fcool%2Fclipboard%3FWOPISrc%3Dhttps%253A%252F%252Fnextcloud.pangea.org%252Findex.php%252Fapps%252Frichdocuments%252Fwopi%252Ffiles%252F11938714_ocdmgvqxn8vf%26ServerId%3D7cdac9e6%26ViewId%3D4%26Tag%3D8ace5d2d56cadd05">
 
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+REGISTRATION REQUEST = |   |   |   |  
+-- | -- | -- | -- | --
+  |   |   |   |  
+< VAT number + | i | m | text | 19.345.631-Q
+  |   |   |   |  
+Name + | i | m | text | PotatoExpress Coop
+  |   |   |   |  
+Region + | i | m | Region | Catalonia
+  |   |   |   |  
+Primary legal entity type + | i | m | Legal entity type | Cooperative
+  |   |   |   |  
+Secondary legal entity type + | i | m | Legal entity subtype | Agricultural cooperative
+  |   |   |   |  
+Social initiative + | i | m | Boolean | FALSE
+  |   |   |   |  
+Telephone + | i | m | text | 972 100 939
+  |   |   |   |  
+Email + | i | m | text | info@potatoexpress.coop
+
+
 
 FIELD | OP | MA | DATA TYPE | EXAMPLE VALUE
 -- | -- | -- | -- | --
 REGISTRATION REQUEST = | |
-< VAT number + | i | text | 19.345.631-Q
+< VAT number + | i | m | text | 19.345.631-Q
 
  			   Name +
  			   Region +
