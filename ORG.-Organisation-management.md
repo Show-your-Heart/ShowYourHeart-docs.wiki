@@ -7,7 +7,7 @@
 
 ***
 
-## ORG.01. ESG accountant attempts to register and requests using method(s)
+## ORG.01. ESG accountant attempts to register and requests using method
 
 * The user arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
 * Then they fill in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
