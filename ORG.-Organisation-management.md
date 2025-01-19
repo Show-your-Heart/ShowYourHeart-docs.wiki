@@ -19,8 +19,9 @@
 
 FIELD | OP | MA | DATA TYPE | EXAMPLE VALUE
 -- | -- | -- | -- | --
-REGISTRATION REQUEST =
- 			< VAT number +
+REGISTRATION REQUEST = | |
+< VAT number + | i | text | 19.345.631-Q
+
  			   Name +
  			   Region +
  			   Primary legal entity type +
