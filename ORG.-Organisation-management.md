@@ -31,8 +31,8 @@
 
 Field | Description
 -- | --
-VAT number | The fiscal identifier of an organisation; in Spanish this is referred to as CIF or NIF
 Name | The full name of the organisation
+VAT number | The fiscal identifier of an organisation; in Spanish this is referred to as CIF or NIF
 Region | The administrative region the organisation belongs to. In Spain, this is referred to as Autonomous community.
 Primary legal entity type | A taxonomy of available legal entity types according to the law ruling the countrynwhere the organisation operates. The primary one is a generalisation that is later refined in the secondary one.
 Secondary legal entity type | A more refined legal entity type.
