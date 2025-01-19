@@ -37,7 +37,7 @@ Secondary legal entity type | A more refined legal entity type. A taxonomy of av
 Social initiative |  _**Not sure what this is, see comment in prototype.**_
 Method | The ESG accounting methods that the organisation intends to apply.
 Networks | The solidarity economy networks that the organisation belongs to.
-Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public.
+Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public. _**Too early? See comment in prototype.**_
 Agreement with terms and conditions | The user accepts the terms and conditions for using the tool.
 Status | The status of the organisation’s registration record = REQUESTED.
 
