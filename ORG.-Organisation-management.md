@@ -7,17 +7,24 @@
 
 ## ORG.01. ESG accountant attempts to register and requests using method(s)
 
+* The user arrives at the login page and clicks on "Not registered yet? Register here" (see Login prototype).
+* Then they fill in the registration form requesting basic organisational data (see Organisation registration prototype). 
+* They also request support for applying a given set of ESG accounting methods. 
+* The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
+* After submitting the request, the tool processes it and presents either a confirmation (see Confirmation prototype) or an error message (see Error prototype).
+
 ![**Login**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Login.png?)
-[View prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
+[View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
+
 
 ![**Organisation registration**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
-[View prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
+[View **Organisation registration** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
 
 ![**Confirmation**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroConfirmacion.png?)
-[View prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-861&t=27HKDDN9V4QD0xjW-4)
+[View **Confirmation** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-861&t=27HKDDN9V4QD0xjW-4)
 
 ![**Error**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroError.png?)
-[View prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-878&t=27HKDDN9V4QD0xjW-4)
+[View **Error** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-878&t=27HKDDN9V4QD0xjW-4)
 
 
 Field | Description
