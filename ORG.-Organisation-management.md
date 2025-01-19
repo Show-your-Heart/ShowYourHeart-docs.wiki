@@ -4,6 +4,12 @@
 ![**ORG. Organisation management** process model](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/Process/ProcessORG.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
+<!-- markdownlint-disable MD033 -->
+<object data="https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg" type="image/svg+xml" style="max-width: 100%; height: auto;">
+  Oops, if you see this text, the image didn't render
+</object>
+<!-- markdownlint-enable MD033 -->
+
 
 ***
 
