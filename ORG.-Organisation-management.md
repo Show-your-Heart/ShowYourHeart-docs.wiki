@@ -5,6 +5,9 @@
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
 
+***
+***
+
 ## ORG.01. ESG accountant attempts to register and requests using method(s)
 
 * The user arrives at the login page and clicks on "Not registered yet? Register here" (see Login prototype).
@@ -13,10 +16,12 @@
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
 * After submitting the request, the tool processes it and presents either a confirmation (see Confirmation prototype) or an error message (see Error prototype).
 
+***
+**Login**
 ![**Login**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Login.png?)
 [View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
-
-
+***
+**Organisation registration**
 ![**Organisation registration**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
 [View **Organisation registration** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
 
