@@ -19,7 +19,25 @@
 
 FIELD | OP | MA | DATA TYPE | EXAMPLE VALUE
 -- | -- | -- | -- | --
-REGISTRATION REQUEST = 			< VAT number + 			   Name + 			   Region + 			   Primary legal entity type + 			   Secondary legal entity type + 			   Social initiative + 			   Telephone + 			   Email + 			   (Website) + 			   Evaluate projects + 			   Contact first name + 			   Contact last name + 			   Public results + 			   SELECTED METHODS =  			   { Method } + 			   Status + 			   Request date 			> | i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			 			i 			i 			i | m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			 			m 			g 			g | text 			text 			Region 			Legal entity type 			Legal entity subtype 			Boolean 			text 			text 			text 			Boolean 			text 			text 			Boolean 			 			ESGA method 			EnumOrgStatus  [Requested] 			date = today() | 19.345.631-Q 			PotatoExpress Coop 			Catalonia 			Cooperative 			Agricultural cooperative 			False 			972 100 939 			info@potatoexpress.coop 			www.potatoexpresss.com 			False 			Laia 			Cirera 			True 			 			XES Social Balance 			Requested 			21/06/2021
+REGISTRATION REQUEST =
+ 			< VAT number +
+ 			   Name +
+ 			   Region +
+ 			   Primary legal entity type +
+ 			   Secondary legal entity type +
+ 			   Social initiative +
+ 			   Telephone +
+ 			   Email +
+ 			   (Website) +
+ 			   Evaluate projects +
+ 			   Contact first name +
+ 			   Contact last name +
+ 			   Public results +
+ 			   SELECTED METHODS =
+  			   { Method } +
+ 			   Status +
+ 			   Request date
+ 			> | i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			i 			 			i 			i 			i | m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			m 			 			m 			g 			g | text 			text 			Region 			Legal entity type 			Legal entity subtype 			Boolean 			text 			text 			text 			Boolean 			text 			text 			Boolean 			 			ESGA method 			EnumOrgStatus  [Requested] 			date = today() | 19.345.631-Q 			PotatoExpress Coop 			Catalonia 			Cooperative 			Agricultural cooperative 			False 			972 100 939 			info@potatoexpress.coop 			www.potatoexpresss.com 			False 			Laia 			Cirera 			True 			 			XES Social Balance 			Requested 			21/06/2021
 
 
 </div>
