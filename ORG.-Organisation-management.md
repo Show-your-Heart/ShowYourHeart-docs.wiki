@@ -10,7 +10,7 @@
 
 ## ORG.01. ESG accountant attempts to register and requests using method
 
-* The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
+* The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Review method application requests](#review-method-application-requests) prototype).
 * The [[User|roles#user]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
 * The [[User|roles#user]] also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
@@ -68,7 +68,7 @@ State | The state of the organisation’s registration record.
 
 ## ORG.02. Network admin evaluates request for using method
 
-* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network.
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Login](#login) prototype)
 * The [[Network admin|roles#network-admin]] can either accept or reject each request.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
@@ -85,7 +85,6 @@ State | The state of the organisation’s registration record.
 
 ### Review method application requests
 The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
-[//]: # ([View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4))
 ![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
