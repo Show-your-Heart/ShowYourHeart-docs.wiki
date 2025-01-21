@@ -30,28 +30,8 @@ List of activities in the process
 **Notes**
 * In Show your Heart v1 (the current version), after the initial registration, the ESG accountant can access the organisational records and add more data (see [Additional registration data](#additional-registration-data) snapshot). In the new version v2 (the one we are developing now), this is not the case. Such additional information will be part of an ESG accounting method with one single-stakeholder survey, offered continuously throughout the year (not via campaigns) by the network to their members.
 
-### Login
-[View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
-![**Login**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Login.png?)
 
-### Organisation registration
-[View **Organisation registration** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
-![**Organisation registration**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
-
-
-### Confirmation
-[View **Confirmation** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-861&t=27HKDDN9V4QD0xjW-4)
-![**Confirmation**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroConfirmacion.png?)
-
-
-### Error
-[View **Error** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-878&t=27HKDDN9V4QD0xjW-4)
-![**Error**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroError.png?)
-
-### Additional registration data
-![**Additional registration data**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-AdditionalRegistrationData.png?)
-
-
+**New information provided in this activity**
 Field | Description
 -- | --
 Name | The full name of the organisation
@@ -72,6 +52,28 @@ Networks | The solidarity economy networks that the organisation belongs to.
 Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public.  $\textcolor{green}{\textbf{Too early? See comment in prototype.}}$
 Agreement with terms and conditions | The user accepts the terms and conditions for using the tool.
 State | The state of the organisation’s registration record.
+
+
+### Login
+[View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
+![**Login**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Login.png?)
+
+### Organisation registration
+[View **Organisation registration** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
+![**Organisation registration**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
+
+### Confirmation
+[View **Confirmation** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-861&t=27HKDDN9V4QD0xjW-4)
+![**Confirmation**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroConfirmacion.png?)
+
+### Error
+[View **Error** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-878&t=27HKDDN9V4QD0xjW-4)
+![**Error**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroError.png?)
+
+### Additional registration data
+This screen from the version v1 is just here for information purposes. We do not have to implement it in v2.
+![**Additional registration data**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-AdditionalRegistrationData.png?)
+
 
 
 ## ORG.02. Network admin evaluates request for using method
