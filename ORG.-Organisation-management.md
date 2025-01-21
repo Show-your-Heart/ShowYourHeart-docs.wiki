@@ -93,7 +93,6 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 ![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
-
 ## ORG.03. Network admin rejects accepted request for using method 
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
