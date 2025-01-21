@@ -65,7 +65,7 @@ Secondary legal entity type | A more refined legal entity type. A taxonomy of av
 Social initiative |  $\textcolor{green}{\textbf{Not sure what this is, see comment in prototype}}$
 Method | The ESG accounting methods that the organisation intends to apply.
 Networks | The solidarity economy networks that the organisation belongs to.
-Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public. _**Too early? See comment in prototype.**_
+Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public.  $\textcolor{green}{\textbf{Too early? See comment in prototype.}}$
 Agreement with terms and conditions | The user accepts the terms and conditions for using the tool.
 State | The state of the organisation’s registration record.
 
@@ -73,12 +73,7 @@ State | The state of the organisation’s registration record.
 ## ORG.02. Network admin evaluates request for using method
 
 
-* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype) 
-
-```diff 
-+ We need to design this prototype!
-```
-
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype) $\textcolor{green}{\textbf{We need to design this prototype!}}$
 * The [[Network admin|roles#network-admin]] can either accept or reject each request.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
