@@ -62,3 +62,12 @@ Public results | Whether the organisation would like to have their ESG accountin
 Agreement with terms and conditions | The user accepts the terms and conditions for using the tool.
 Status | The status of the organisation’s registration record = REQUESTED.
 
+
+## ORG.02. Network admin evaluates request for using method
+
+[//]: # (This syntax works like a comment, and won't appear in any output.)
+[//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
+
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network (see [Login](#login) prototype).
+* The [[Network admin|roles#network-admin]] can  
+
