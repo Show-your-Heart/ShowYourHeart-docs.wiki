@@ -86,7 +86,6 @@ State | The state of the organisation’s registration record.
 ### Review method application requests
 The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
 [//]: # ([View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4))
-![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/
-OLD-ReviewMethodRequests.png?)
+![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
