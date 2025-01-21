@@ -11,7 +11,7 @@
 ## ORG.01. ESG accountant attempts to register and requests using method
 
 * The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
-* The [[User|roles#user]]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
+* The [[User|roles#user]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
 * The [[User|roles#user]] also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
 * After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype). The tool reaction consists of:
@@ -80,5 +80,5 @@ State | The state of the organisation’s registration record.
     * If it is the first time that one of the method application requests of the organisation has been accepted, then 
       * The tool sets the state of the organisation to "OrganisationRegistrationAccepted", in the table ORGANISATION (previously named ENTITIES).
       * The tool changes the role of the user to [[ESG accountant|roles#esg-accountant]].
-    * The tool sends an email to the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" email template 
+    * The tool sends an email to the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" [[email template|ema.-email-template-management]]
 
