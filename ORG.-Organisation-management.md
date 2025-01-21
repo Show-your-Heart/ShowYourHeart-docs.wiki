@@ -1,13 +1,5 @@
 # ORG. Organisation management process model
 
-```diff 
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
-
 ![**ORG. Organisation management** process model](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/Process/ProcessORG.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
@@ -82,6 +74,11 @@ State | The state of the organisation’s registration record.
 
 
 * The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype) 
+
+```diff 
++ We need to design this prototype!
+```
+
 * The [[Network admin|roles#network-admin]] can either accept or reject each request.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
