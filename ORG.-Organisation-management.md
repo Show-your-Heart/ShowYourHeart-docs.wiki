@@ -6,9 +6,10 @@
 
 List of activities in the process
 * [ORG.01. ESG accountant attempts to register and requests using method](#org01-esg-accountant-attempts-to-register-and-requests-using-method)
-* [ORG.02. Network admin evaluates request for using method](org02-network-admin-evaluates-request-for-using-method)
-* [ORG.03. Network admin rejects accepted request for using method](org03-network-admin-rejects-accepted-request-for-using-method)
-* [ORG.04. Network admin accepts rejected request for using method](org04-network-admin-accepts-rejected-request-for-using-method)
+* [ORG.02. Network admin evaluates request for using method](#org02-network-admin-evaluates-request-for-using-method)
+* [ORG.03. Network admin rejects accepted request for using method](#org03-network-admin-rejects-accepted-request-for-using-method)
+* [ORG.04. Network admin accepts rejected request for using method](#org04-network-admin-accepts-rejected-request-for-using-method)
+
 
 ***
 
