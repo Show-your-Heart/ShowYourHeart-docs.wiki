@@ -117,3 +117,14 @@ This screen from the version v1 is just here for information purposes. The corre
 * The interaction is similar to that of [ORG.03. Network admin rejects accepted request for using method](#org03-network-admin-rejects-accepted-request-for-using-method). In this case, the checkboxes are unchecked.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
 
+
+## ORG.05. User, ESG accountant or Network admin request to unregister an organisation
+
+An unregistered [[User|roles#user]] or an [[ESG accountant|roles#esg-accountant]] might want unregister their organisation. They cannot do this themselves, but can send a request.
+
+Similarly, the [[Network admins|roles#network-admin]] can do the same (e.g. when they know that an organisation has ceased to exist.
+
+The [[Superadmin|roles#superadmin]] should have a feature to set the state of the organisation to "OrganisationUnregistered". Unless GDPR forces us to do this, we will not delete the organisational data nor their ESG accounts.
+
+
+
