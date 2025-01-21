@@ -5,7 +5,7 @@
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
 List of activities in the process
-* [[ORG.01. ESG accountant attempts to register and requests using method|#org.01.-ESG-accountant-attempts-to-register-and-requests-using-method]]
+* [[ORG.01. ESG accountant attempts to register and requests using method|#org.01.-esg-accountant-attempts-to-register-and-requests-using-method]]
 
 ***
 
