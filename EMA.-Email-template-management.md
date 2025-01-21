@@ -31,7 +31,7 @@ ESG account performance evaluation unsuccessful |
 ESG account performance evaluation approved | 
 Sello | $\textcolor{green}{\textbf{What is this template for? Is it one of the earlier ones}}$ $\textcolor{green}{\textbf{(e.g. ESG account performance evaluation approved)}}$
 
-# Email configuration managed by the Network admin
+## Email configuration managed by the Network admin
 
 Field | Example
 -- | --
