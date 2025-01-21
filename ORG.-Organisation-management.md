@@ -94,7 +94,6 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 
 
 ## ORG.03. Network admin rejects accepted request for using method
-## ORG.03. Network admin rejects accepted request for using method 
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
