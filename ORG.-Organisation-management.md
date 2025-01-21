@@ -88,9 +88,6 @@ State | The state of the organisation’s registration record.
     * The tool sends an email to the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" [[email template|ema.-email-template-management]]
 
 
-### Review method application requests
-The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
-![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
 ## ORG.03. Network admin rejects accepted request for using method 
