@@ -15,9 +15,11 @@
 * The [[User|roles#user]] also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
 * After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype). The tool reaction consists of:
-  * The tool stores the organisational data in the table ORGANISATION (previously named ENTITY).
-  * The tool creates a user with the role [[User|roles#user]], using the available data; e.g. Contact first name, Contact last name, Telephone, Email.
+  * The tool stores the organisational data in the table ORGANISATION (previously named ENTITIES).
+  * The tool sets the state of the organisation to "OrganisationRegistrationRequested".
+  * The tool creates a user with the role [[User|roles#user]], using the available data; e.g. Contact first name, Contact last name, Telephone, Email. The table is named USER.
   * The tool stores each request to use a method in the table METHOD_REQUEST (previously named ENTITY_MODULE), and it will be available for the corresponding [[ Network admin | roles#network-admin ]] to evaluate (i.e. the admin of the network that offers this method).
+  * The tool sets the state of the method application request to "MethodApplicationRequested".
   * The tool sends an email to the [[User|roles#user]], using the "Registration request" email template.
   * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[User|roles#user]], using the "Method request" email template. 
 
@@ -61,7 +63,7 @@ Method | The ESG accounting methods that the organisation intends to apply.
 Networks | The solidarity economy networks that the organisation belongs to.
 Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public. _**Too early? See comment in prototype.**_
 Agreement with terms and conditions | The user accepts the terms and conditions for using the tool.
-Status | The status of the organisation’s registration record = REQUESTED.
+State | The state of the organisation’s registration record.
 
 
 ## ORG.02. Network admin evaluates request for using method
@@ -71,12 +73,12 @@ Status | The status of the organisation’s registration record = REQUESTED.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
   * If the decision is a rejection:
-    * The tool sets the state of the method application request state to "RequestRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE).
+    * The tool sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE).
     * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]]), informing on the acceptance, using the "Registration rejection" email template 
   * If the decision is an acceptance:
-    * The tool sets the state of the method application request state to "RequestAccepted", in table METHOD_REQUEST (previously named ENTITY_MODULE).
+    * The tool sets the state of the method application request state to "MethodApplicationAccepted", in table METHOD_REQUEST (previously named ENTITY_MODULE).
     * If it is the first time that one of the method application requests of the organisation has been accepted, then 
-      * The tool sets the state of the organisation to "OrganisationAccepted", in the table ORGANISATION (previously named ENTITIES).
+      * The tool sets the state of the organisation to "OrganisationRegistrationAccepted", in the table ORGANISATION (previously named ENTITIES).
       * The tool changes the role of the user to [[ESG accountant|roles#esg-accountant]].
     * The tool sends an email to the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" email template 
 
