@@ -12,7 +12,7 @@ List of activities in the process
 
 ## ORG.01. ESG accountant attempts to register and requests using method
 
-* The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Review method application requests](#review-method-application-requests) prototype).
+* The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
 * The [[User|roles#user]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
 * The [[User|roles#user]] also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
@@ -70,7 +70,7 @@ State | The state of the organisation’s registration record.
 
 ## ORG.02. Network admin evaluates request for using method
 
-* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Login](#login) prototype)
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype)
 * The [[Network admin|roles#network-admin]] can either accept or reject each request.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
@@ -90,3 +90,13 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 ![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
+
+## ORG.04. Network admin rejects accepted request for using method 
+
+* The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
+* The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
+
+## ORG.05. Network admin accepts rejected request for using method
+
+* The [[Network admin|roles#network-admin]] might want to accept a previously rejected requestaccepted.
+* The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
