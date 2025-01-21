@@ -27,6 +27,8 @@ List of activities in the process
   * The tool sends an email to the [[User|roles#user]], using the "Registration request" [[email template|ema.-email-template-management]].
   * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[User|roles#user]], using the "Method request" [[email template|ema.-email-template-management]]. 
 
+**Notes**
+* In Show your Heart v1 (the current version), after the initial registration, the ESG accountant can access the organisational records and add more data (see [Additional registration data](#additional-registration-data) snapshot). In the new version v2 (the one we are developing now), this is not the case. Such additional information will be part of an ESG accounting method with one single-stakeholder survey, offered continuously throughout the year (not via campaigns) by the network to their members.
 
 ### Login
 [View **Login** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-738&t=27HKDDN9V4QD0xjW-4)
@@ -46,6 +48,8 @@ List of activities in the process
 [View **Error** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-878&t=27HKDDN9V4QD0xjW-4)
 ![**Error**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroError.png?)
 
+### Additional registration data
+![**Additional registration data**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-AdditionalRegistrationData.png?)
 
 
 Field | Description
