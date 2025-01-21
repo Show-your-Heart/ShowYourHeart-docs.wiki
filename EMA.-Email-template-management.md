@@ -17,7 +17,7 @@ Password recovery | Email sent when a user has forgotten their password (see th
 Email signature | This template defines the email signature that is included at the bottom of each and every email sent on behalf of the network.
 Registration acceptance | Email sent when the [Network admin](roles#network-admin) accepts the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
 Registration rejection | Email sent when the [Network admin](roles#network-admin) rejects the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
-Respuestas externas | $\textcolor{green}{\textbf{What is this template for?}}$  $\textcolor{green}{\textbf{There will have to be one template per method offered by the network}}$
+Respuestas externas |  $\textcolor{green}{\textbf{What is this template for}}$
 Asociativo | $\textcolor{green}{\textbf{These six cannot be hard-coded, but will depend on the multiple-stakeholder surveys defined by the ESG accounting method engineer}}$
 Laboral | 
 Profesional | 
