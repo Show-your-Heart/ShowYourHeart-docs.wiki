@@ -29,7 +29,7 @@ ESG account data validation closure |
 ESG account data validation acceptance | 
 ESG account performance evaluation unsuccessful | 
 ESG account performance evaluation approved | 
-Sello | $\textcolor{green}{\textbf{What is this template for? Is it one of the earlier ones (e.g. ESG account performance evaluation approved)}}$
+Sello | $\textcolor{green}{\textbf{What is this template for? Is it one of the earlier ones}}$ $\textcolor{green}{\textbf{(e.g. ESG account performance evaluation approved)}}$
 
 # Email configuration managed by the Network admin
 
