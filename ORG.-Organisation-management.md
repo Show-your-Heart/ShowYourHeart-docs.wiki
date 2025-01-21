@@ -62,7 +62,7 @@ Region | The administrative region the organisation belongs to. In Spain, this i
 City | The city the organisation belongs to.
 Primary legal entity type | The primary legal entity type is a generalisation that is later refined in the secondary one (e.g. cooperative, limited society, foundation, etc.).
 Secondary legal entity type | A more refined legal entity type. A taxonomy of available legal entity types according to the law ruling the country where the organisation operates.
-Social initiative |  _**Not sure what this is, see comment in prototype.**_ $\textcolor{red}{\textsf{Not sure what this is, see comment in prototype}}$
+Social initiative |  _**Not sure what this is, see comment in prototype.**_ $\textcolor{green}{\text{Not sure what this is, see comment in prototype}}$
 Method | The ESG accounting methods that the organisation intends to apply.
 Networks | The solidarity economy networks that the organisation belongs to.
 Public results | Whether the organisation would like to have their ESG accounting results published online and available for the general public. _**Too early? See comment in prototype.**_
