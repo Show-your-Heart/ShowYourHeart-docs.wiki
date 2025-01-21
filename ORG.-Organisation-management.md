@@ -72,8 +72,8 @@ State | The state of the organisation’s registration record.
 
 
 ## ORG.02. Network admin evaluates request for using method
-
-* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype) $${\color{green}We need to create this prototype}$$
++ text in green
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network. See [Review method application requests](#review-method-application-requests) prototype) 
 * The [[Network admin|roles#network-admin]] can either accept or reject each request.
 * The reaction of the tool is as follows:
   * The tool stores the decision.
