@@ -20,8 +20,8 @@
   * The tool creates a user with the role [[User|roles#user]], using the available data; e.g. Contact first name, Contact last name, Telephone, Email. The table is named USER.
   * The tool stores each request to use a method in the table METHOD_REQUEST (previously named ENTITY_MODULE), and it will be available for the corresponding [[ Network admin | roles#network-admin ]] to evaluate (i.e. the admin of the network that offers this method).
   * The tool sets the state of the method application request to "MethodApplicationRequested".
-  * The tool sends an email to the [[User|roles#user]], using the "Registration request" email template.
-  * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[User|roles#user]], using the "Method request" email template. 
+  * The tool sends an email to the [[User|roles#user]], using the "Registration request" [[email template|ema.-email-template-management]].
+  * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[User|roles#user]], using the "Method request" [[email template|ema.-email-template-management]]. 
 
 
 ### Login
@@ -74,7 +74,7 @@ State | The state of the organisation’s registration record.
   * The tool stores the decision.
   * If the decision is a rejection:
     * The tool sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE).
-    * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]]), informing on the acceptance, using the "Registration rejection" email template 
+    * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]]), informing on the acceptance, using the "Registration rejection" [[email template|ema.-email-template-management]] 
   * If the decision is an acceptance:
     * The tool sets the state of the method application request state to "MethodApplicationAccepted", in table METHOD_REQUEST (previously named ENTITY_MODULE).
     * If it is the first time that one of the method application requests of the organisation has been accepted, then 
