@@ -3,11 +3,6 @@
 This is a simple process that just consists of the definition of several templates used to send emails. Each template is the responsibility of either the [[Superadmin|roles#superadmin]] or the [[Network admin|roles#network-admin]].
 
 
-### Email template management screen
-The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
-![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-EmailTemplates.png?)
-
-
 ## Email templates managed by the Superadmin
 
 **Template** | **Description**
@@ -37,6 +32,12 @@ ESG account performance evaluation unsuccessful |
 ESG account performance evaluation approved | 
 Sello | $\textcolor{green}{\textbf{What is this template for? Is it one of the earlier ones}}$ $\textcolor{green}{\textbf{(e.g. ESG account performance evaluation approved)}}$
 
+
+### Email template management screen
+The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
+![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-EmailTemplates.png?)
+
+
 ## Email configuration managed by the Network admin
 
 Field | Example
@@ -51,6 +52,11 @@ Protocol TLS | True
 Info email sender | bsocial@xes.cat
 Acceptance email sender | bsocial@xes.cat
 Individual email sender | bsocial@xes.cat
+
+### Email configuration screen
+The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
+![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-EmailServerManagement.png?)
+
 
 
 
