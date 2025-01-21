@@ -87,10 +87,13 @@ State | The state of the organisation’s registration record.
       * The tool changes the role of the user to [[ESG accountant|roles#esg-accountant]].
     * The tool sends an email to the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" [[email template|ema.-email-template-management]]
 
+### Review method application requests
+The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
+![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
 
 
 
-## ORG.03. Network admin rejects accepted request for using method 
+## Que pasa
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
