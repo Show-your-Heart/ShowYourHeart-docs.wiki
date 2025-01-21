@@ -102,9 +102,18 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 ## ORG.03. Network admin rejects accepted request for using method
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
+* Currently, in v1, this is done by navigating to the organisation record (Entitites), selecting the organisation, and clicking on the checkboxes listing the methods available for the organisation, to leave them checked. See [Accept rejected request](#accept-rejected-request) screenshot from version v1 but be aware that this interaction and prototypes still need to be designed in Figma.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
+
+
+### Accept rejected request
+This screen from the version v1 is just here for information purposes. The corresponding Figma prototype for v2 still needs to be designed.
+![**Accept rejected request**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-AcceptRejectedRequest.png?)
+
 
 ## ORG.04. Network admin accepts rejected request for using method
 
-* The [[Network admin|roles#network-admin]] might want to accept a previously rejected requestaccepted.
+* The [[Network admin|roles#network-admin]] might want to accept a previously rejected request.
+* The interaction is similar to that of [ORG.03. Network admin rejects accepted request for using method](#org03-network-admin-rejects-accepted-request-for-using-method). In this case, the checkboxes are unchecked.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
+
