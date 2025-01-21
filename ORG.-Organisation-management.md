@@ -7,8 +7,8 @@
 List of activities in the process
 * [ORG.01. ESG accountant attempts to register and requests using method](#org01-esg-accountant-attempts-to-register-and-requests-using-method)
 * [ORG.02. Network admin evaluates request for using method](org02-network-admin-evaluates-request-for-using-method)
-* [ORG.04. Network admin rejects accepted request for using method](org04-network-admin-rejects-accepted-request-for-using-method)
-* [ORG.05. Network admin accepts rejected request for using method](org05-network-admin-accepts-rejected-request-for-using-method)
+* [ORG.03. Network admin rejects accepted request for using method](org03-network-admin-rejects-accepted-request-for-using-method)
+* [ORG.04. Network admin accepts rejected request for using method](org04-network-admin-accepts-rejected-request-for-using-method)
 
 ***
 
@@ -93,12 +93,12 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 
 
 
-## ORG.04. Network admin rejects accepted request for using method 
+## ORG.03. Network admin rejects accepted request for using method 
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
 
-## ORG.05. Network admin accepts rejected request for using method
+## ORG.04. Network admin accepts rejected request for using method
 
 * The [[Network admin|roles#network-admin]] might want to accept a previously rejected requestaccepted.
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
