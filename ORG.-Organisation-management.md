@@ -10,11 +10,15 @@
 
 ## ORG.01. ESG accountant attempts to register and requests using method
 
-* The user arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
-* Then they fill in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
-* They also request support for applying a given set of ESG accounting methods. 
+* The _User_ arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
+* The _User_ fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
+* The _User_ also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
-* After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype).
+* After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype). The tool reaction consists of:
+  * The tool stores the organisational data in the table ORGANISATION (previously named ENTITY)
+  * The tool stores each request to use a method in the table METHOD_REQUEST (previously named ENTITY_MODULE), and it will be available for the corresponding _Network administrator_ to evaluate (i.e. the admin of the network that offers this method).
+  * The tool sends an email to the _User_, using the "Registration request" email template.
+  * The tool sends an email to each _Network administrator_ that offers a method requested by the _User_, using the "Method request" email template. 
 
 
 ### Login
