@@ -4,15 +4,15 @@ This is a simple process that just consists of the definition of several templat
 
 ## Email templates managed by the Superadmin
 
-Template | Description
+**Template** | **Description**
 -- | --
-Registration request | The email sent when a user attempts to register an organisation (see activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method)).
-Method request | The email sent to the Network admin when a [User](roles#user) or an [ESG accountant](roles#esg-accountant) request using one of the methods offered by their network (see activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method)).
-Password recovery | 
+Registration request | Email sent when a user attempts to register an organisation (see activity [ORG.01. ESG accountant attempts to register and requests using method](org-organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method)).
+Method request | Email sent to the Network admin when a [User](roles#user) or an [ESG accountant](roles#esg-accountant) request using one of the methods offered by their network (see activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method)).
+Password recovery | Email sent when a user has forgotten their password (see the [Login](#login) screen, 
 
 ## Email templates managed by the Network admin
 
-Template | Description
+**Template** | **Description**
 -- | --
 Email signature | 
 Registration acceptance | 
