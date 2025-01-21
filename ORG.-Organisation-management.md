@@ -10,15 +10,15 @@
 
 ## ORG.01. ESG accountant attempts to register and requests using method
 
-* The [[ User | roles#users ]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
-* The [[ User | roles#users ]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
-* The [[ User | roles#users ]] also requests support for applying a given set of ESG accounting methods. 
+* The [[ User | roles#user ]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
+* The [[ User | roles#user ]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
+* The [[ User | roles#user ]] also requests support for applying a given set of ESG accounting methods. 
 * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
 * After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype). The tool reaction consists of:
   * The tool stores the organisational data in the table ORGANISATION (previously named ENTITY)
   * The tool stores each request to use a method in the table METHOD_REQUEST (previously named ENTITY_MODULE), and it will be available for the corresponding [[ Network admin | roles#network-admin ]] to evaluate (i.e. the admin of the network that offers this method).
   * The tool sends an email to the _User_, using the "Registration request" email template.
-  * The tool sends an email to each _Network administrator_ that offers a method requested by the [[ User | roles#users ]], using the "Method request" email template. 
+  * The tool sends an email to each _Network administrator_ that offers a method requested by the [[ User | roles#user ]], using the "Method request" email template. 
 
 
 ### Login
