@@ -5,7 +5,7 @@ This is a simple process that just consists of the definition of several templat
 
 ### Email template management screen
 The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
-![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-ReviewMethodRequests.png?)
+![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-EmailTemplates.png?)
 
 
 ## Email templates managed by the Superadmin
