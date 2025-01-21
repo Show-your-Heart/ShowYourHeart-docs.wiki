@@ -65,9 +65,17 @@ Status | The status of the organisation’s registration record = REQUESTED.
 
 ## ORG.02. Network admin evaluates request for using method
 
-
-[//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
-hooa [//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
-* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network (see [Login](#login) prototype).
-* The [[Network admin|roles#network-admin]] can  
+* The [[Network admin|roles#network-admin]] reads the list of pending requests to apply a method offered by their network.
+* The [[Network admin|roles#network-admin]] can either accept or reject each request.
+* The reaction of the tool is as follows:
+  * The tool stores the decision.
+  * If the decision is a rejection:
+    * The tool sets the state of the method application request state to "RequestRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE).
+    * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration rejection" email template 
+  * If the decision is an acceptance:
+    * The tool sets the state of the method application request state to "RequestAccepted", in table METHOD_REQUEST (previously named ENTITY_MODULE).
+    * If it is the first time that one of the method application requests of the organisation has been accepted, then 
+      * The tool sets the state of the organisation to "OrganisationAccepted", in the table ORGANISATION (previously named ENTITIES).
+      * The tool creates a user for the ESG accountant, using the available data; e.g. Contact first name, Contact last name 
+    * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]], informing on the acceptance, using the "Registration acceptance" email template 
 
