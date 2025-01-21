@@ -93,7 +93,7 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 
 
 
-## ORG.03
+## ORG.03. Network admin rejects accepted request for using method
 ## ORG.03. Network admin rejects accepted request for using method 
 
 * The [[Network admin|roles#network-admin]] might want to reject a previously accepted request.
