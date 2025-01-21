@@ -6,6 +6,7 @@
 
 List of activities in the process
 * [ORG.01. ESG accountant attempts to register and requests using method](#org01-esg-accountant-attempts-to-register-and-requests-using-method)
+* [ORG.02. Network admin evaluates request for using method](org02-network-admin-evaluates-request-for-using-method)
 
 ***
 
