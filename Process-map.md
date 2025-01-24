@@ -1,6 +1,6 @@
 The following list presents the main, coarse-grained business processes of Show your Heart. Each process is specified in detail in a separate page.
 
-* **[USE. User management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/Roles)**: defining users roles and their permissions.
+* **[Roles](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/Roles)**: defining users roles and their permissions.
 * **[ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management)**: organisations register and request applying a method offered by a network. 
 * **MAS. Master data management**: examples of master data are legal entity types and industry sectors; it could also include defining the email templates related to organisation registration.
 * **NET. Network management**: defining the networks that are using the tool.
