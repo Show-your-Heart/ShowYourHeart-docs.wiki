@@ -15,18 +15,21 @@ Password recovery | Email sent when a user has forgotten their password (see th
 
 **Template** | **Description**
 -- | --
-**Generic ones** | 
+**Generic templates** | 
 Email signature | This template defines the email signature that is included at the bottom of each and every email sent on behalf of the network.
 Registration acceptance | Email sent when the [Network admin](roles#network-admin) accepts the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
 Registration rejection | Email sent when the [Network admin](roles#network-admin) rejects the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
+
+
+**Method specific templates** | **Related to multiple-stakeholder surveys**
 Respuestas externas |  $\textcolor{green}{\textbf{What is this template for?}}$ Cuando una persona externa a la entidad ha rellenado el cuestionario externo, esto es la confirmación de la recepción de la respuesta. 
-**Method specific ones** | 
 Asociativo |  $\textcolor{green}{\textbf{These six cannot be hard-coded, but will depend on}}$  $\textcolor{green}{\textbf{the multiple-stakeholder surveys defined by the ESG accounting method engineer}}$
 Laboral | 
 Profesional | 
 Voluntario | 
 Impacto comunitario personas | 
 Impacto comunitario entidades | 
+**Method specific templates** | **Related to multiple-stakeholder surveys**
 ESG account data validation revision | $\textcolor{green}{\textbf{There will have to be one template per method offered by the network}}$
 ESG account data validation closure | 
 ESG account data validation acceptance | 
