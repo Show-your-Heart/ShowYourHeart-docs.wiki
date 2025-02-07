@@ -23,22 +23,27 @@ Registration rejection | Email sent when the [Network admin](roles#network-admi
 
 ### Specific to the multiple-stakeholder surveys of the methods offered by the network 
 
-**Template** | **Related to multiple-stakeholder surveys**
+These templates are only shown to the [[Network admin|roles#network-admin]] when they have created a method that includes multiple-stakeholder surveys.
+
+**Template** | **Description**
 -- | --
-Respuestas externas |  $\textcolor{green}{\textbf{What is this template for?}}$ Cuando una persona externa a la entidad ha rellenado el cuestionario externo, esto es la confirmación de la recepción de la respuesta. 
-Asociativo |  $\textcolor{green}{\textbf{These six cannot be hard-coded, but will depend on}}$  $\textcolor{green}{\textbf{the multiple-stakeholder surveys defined by the ESG accounting method engineer}}$
-Laboral | 
-Profesional | 
-Voluntario | 
-Impacto comunitario personas | 
-Impacto comunitario entidades | 
-**Method specific templates** | **Related to multiple-stakeholder surveys**
-ESG account data validation revision | $\textcolor{green}{\textbf{There will have to be one template per method offered by the network}}$
-ESG account data validation closure | 
-ESG account data validation acceptance | 
-ESG account performance evaluation unsuccessful | 
-ESG account performance evaluation approved | 
-Sello | $\textcolor{green}{\textbf{What is this template for? Is it one of the earlier ones}}$ $\textcolor{green}{\textbf{(e.g. ESG account performance evaluation approved)}}$
+Acknowledgement of survey response | (_Respuestas externas_, in version V1) When a stakeholder has responded a survey sent to them, the tool send them an email using this template, acknowledging receipt of the response and thanking them for their participation. This template is used for any multiple-stakeholder survey (i.e. there is no need to define one per survey).
+Invitation to <survey-name> survey | (_Asociativo, Laboral, Profesional, Voluntario, Impacto comunitario personas_, and _Impacto comunitario entidades_, in version V1). When a [[Network admin|roles#network-admin]] decides to invite a group of stakeholders to respond a multiple-stakeholder survey, then the tool sends them emails using these templates. These templates are dependent on the existence of such multiple-stakeholder surveys; not all ESG accounting methods have such surveys. For instance, the XES Social Balance has the folllowing suvrveys with their corresponding templates: _Asociativo, Laboral, Profesional, Voluntario_. As a result, these templates cannot be hard-coded in the tool, but be created on demand.
+
+
+### Specific to the stages of the methods offered by the network 
+
+**Template** | **Description**
+-- | --
+**Data validation stage** | All ESG accounting methods are expected to include the data validation stage, so this template is always necessary.
+ESG account data validation revision | When a [Network admin](roles#network-admin) finds errors in the data of an ESG account, they can reopen it and ask the organisation to revise the data. Then the tool sends the ESG accountant an email using this template.
+ESG account data validation closure | When a [Network admin](roles#network-admin) decides to close an ESG account after attempting to perform its data validation unsuccessfully, the tool sends the ESG accountant an email using this template. It is a way to close ESG accounts without considering their results valid; the organisations are not credited as having fulfilled the auditing (e.g. they do not receive a label) and their data is not considered in later aggregated reports.
+ESG account data validation acceptance | When a [Network admin](roles#network-admin) considers that the data in an ESG account is valid, the tool sends the ESG accountant an email using this template. 
+**Performance asessment stage** | Not all ESG accounting methods are expected to include the data validation stage, so these templates are conditional to the activation of that stage in a method offered by the network. 
+ESG account performance evaluation unsuccessful | When the ESG performance of the organisation does not satisty the minimum requirements of the network (expressed by their scoring scheme and certification requirements, the tool sends the ESG accountant an email with this template.
+ESG account performance evaluation approved | When the ESG performance of the organisation is good enough and satisfies the minimum requirements of the network (expressed by their scoring scheme and certification requirements, the tool sends the ESG accountant an email with this template.
+Certification issuance | (_Sello_, in version V1) When the [Network admin](roles#network-admin) has generated the labels or any other document certifying that the organisation meets the minimum ESG performance requirements, the tool sends the ESG accountant an email with this template.
+
 
 
 ### Email template management screen
