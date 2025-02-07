@@ -47,9 +47,9 @@ Certification issuance | (_Sello_, in version V1) When the [Network admin](roles
 
 
 ### Email template management screen
-The Figma prototypes for this activity are not designed yet. We include snapshots from the current versions of Show your Heart.
-![**Review method application requests**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/OLD-EmailTemplates.png?)
-
+[View **Email template management screen** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=584-698&t=Brkr4X9cAAoIE3tv-4)
+![**Email template management**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/06-01-Email%20template%20list.png?)
+There is actually a sequence of prototypes, showing the process of editing a template.
 
 ## Email configuration managed by the Network admin
 
