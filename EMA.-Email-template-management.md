@@ -15,7 +15,8 @@ Password recovery | Email sent when a user has forgotten their password (see th
 
 **Template** | **Description**
 -- | --
-**Generic ones**
+**Generic ones** | 
+-- | --
 Email signature | This template defines the email signature that is included at the bottom of each and every email sent on behalf of the network.
 Registration acceptance | Email sent when the [Network admin](roles#network-admin) accepts the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
 Registration rejection | Email sent when the [Network admin](roles#network-admin) rejects the method application request placed by a [User](roles#user) or an [ESG accountant](roles#esg-accountant). See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
