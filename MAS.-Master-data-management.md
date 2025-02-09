@@ -1,6 +1,6 @@
 # MAS. Master data management
 
-## Geographical scope
+## Geographical scope
 For every organisation, we want to know:
 - Country: We could use the list of the United Nations
 - Region: This could be autonomous communities in the case of Spain, provinces in the case of the Netherlands, states in germany.
