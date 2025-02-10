@@ -14,6 +14,7 @@ There will be a 2-level taxonomy of legal entity types.
  
 ### Primary legal entity type 	
 The primary legal entity type is a generalisation that is later refined in the secondary one (e.g. cooperative, limited society, foundation, etc.). Therefore, this level is generic for all networks and managed by the [[Superadmin|roles#superadmin]].
+When an organisation registers for the first time, they are asked to choose their primary legal entity type (see activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method))
 
 
 ### Secondary legal entity type 
