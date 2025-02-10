@@ -6,6 +6,8 @@ For every organisation, we want to know:
 - Region: This could be autonomous communities in the case of Spain, provinces in the case of the Netherlands, states in germany.
 - City: The lists of cities
 
+The [[Superadmin|roles#superadmin]] maintains this data. 
+
 ## Legal entity types (_formas jurídicas_, in Spanish)
 There will be a 2-level taxonomy of legal entity types. 
 
