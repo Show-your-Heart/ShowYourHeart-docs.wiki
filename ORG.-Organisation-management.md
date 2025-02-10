@@ -12,7 +12,7 @@ List of activities in the process
 
 ***
 
-## ORG.01. ESG accountant attempts to register and requests using method
+## ORG.01. A user attempts to register and requests using method
 
 * Interaction with the interface
   * The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
