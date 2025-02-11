@@ -19,7 +19,7 @@ $\textcolor{green}{\textbf{Comment to discuss with user group}}$
 
 ## Activities
 
-[ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method)
+[ORG.01. Visitor attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-visitor-attempts-to-register-and-requests-using-method)
 
 ## Prototypes
 ### Error
