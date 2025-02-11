@@ -23,9 +23,9 @@ Subnetwork admins are representatives of a smaller network that is under the umb
   * REAS is unlikely to use this type of users. Each territorial network will have their own Network administrator.
   * But other networks might be interested in having _Sub-network administrators_. E.g. Economy of the Common Good might have local networks and delegate the management of ESG accounting to each. Still, they all might share the same ESG accounting method, defined by their corresponding _Network administrator_ (outside of the tool). 
 
-### User
+### Visitor
 
-Users are unregistered users of the tool. Typically they are the representatives of an organisation that wants to conduct ESG accounting.  of the organisations conducting the ESG accounting. They can only:
+Visitors are unregistered users of the tool. Typically they are the representatives of an organisation that wants to conduct ESG accounting.  of the organisations conducting the ESG accounting. They can only:
   * Request the registration of the organisation.
   * Request a network to let them apply a method offered by that network.
 
