@@ -1,7 +1,7 @@
 
-## Users
+## Roles
 
-[[User|roles#user]]
+[[Visitor|roles#visitor]]
 
 [[Superadmin|roles#superadmin]]
 
