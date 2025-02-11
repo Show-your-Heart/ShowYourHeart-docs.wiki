@@ -4,7 +4,7 @@
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessORG.svg)
 
 List of activities in the process
-* [ORG.01. ESG accountant attempts to register and requests using method](#org01-esg-accountant-attempts-to-register-and-requests-using-method)
+* [ORG.01. Visitor attempts to register and requests using method](#org01-visitor-attempts-to-register-and-requests-using-method)
 * [ORG.02. Network admin evaluates request for using method](#org02-network-admin-evaluates-request-for-using-method)
 * [ORG.03. Network admin rejects accepted request for using method](#org03-network-admin-rejects-accepted-request-for-using-method)
 * [ORG.04. Network admin accepts rejected request for using method](#org04-network-admin-accepts-rejected-request-for-using-method)
@@ -12,21 +12,21 @@ List of activities in the process
 
 ***
 
-## ORG.01. A user attempts to register and requests using method
+## ORG.01. Visitor attempts to register and requests using method
 
 * Interaction with the interface
-  * The [[User|roles#user]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
-  * The [[User|roles#user]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
-  * The [[User|roles#user]] also requests support for applying a given set of ESG accounting methods. 
+  * The [[Visitor|roles#visitor]] arrives at the login page and clicks on "Not registered yet? Register here" (see [Login](#login) prototype).
+  * The [[Visitor|roles#visitor]] fills in the registration form requesting basic organisational data (see [Organisation registration](#organisation-registration) prototype). 
+  * The [[Visitor|roles#visitor]] also requests support for applying a given set of ESG accounting methods. 
   * The tool should only present the methods offered by networks that accept this type of organisation (based on geographical scope, legal entity type, and sector).
 * After submitting the request, the tool processes it and presents either a confirmation (see [Confirmation](#confirmation) prototype) or an error message (see [Error](#error) prototype). The tool reaction consists of:
   * The tool stores the organisational data in the table ORGANISATION (previously named ENTITIES).
   * The tool sets the state of the organisation to "OrganisationRegistrationRequested".
-  * The tool creates a user with the role [[User|roles#user]], using the available data; e.g. Contact first name, Contact last name, Telephone, Email. The table is named USER.
+  * The tool creates a user with the role [[Visitor|roles#visitor]], using the available data; e.g. Contact first name, Contact last name, Telephone, Email. The table is named USER.
   * The tool stores each request to use a method in the table METHOD_REQUEST (previously named ENTITY_MODULE), and it will be available for the corresponding [[ Network admin | roles#network-admin ]] to evaluate (i.e. the admin of the network that offers this method).
   * The tool sets the state of the method application request to "MethodApplicationRequested".
-  * The tool sends an email to the [[User|roles#user]], using the "Registration request" [[email template|ema.-email-template-management]].
-  * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[User|roles#user]], using the "Method request" [[email template|ema.-email-template-management]]. 
+  * The tool sends an email to the [[Visitor|roles#visitor]], using the "Registration request" [[email template|ema.-email-template-management]].
+  * The tool sends an email to each [[Network admin|roles#network-admin]] that offers a method requested by the [[Visitor|roles#visitor]], using the "Method request" [[email template|ema.-email-template-management]]. 
 
 **Notes**
 * In Show your Heart v1 (the current version), after the initial registration, the ESG accountant can access the organisational records and add more data (see [Additional registration data](#additional-registration-data) snapshot). In the new version v2 (the one we are developing now), this is not the case. Such additional information will be part of an ESG accounting method with one single-stakeholder survey, offered continuously throughout the year (not via campaigns) by the network to their members.
@@ -86,7 +86,7 @@ This screen from the version v1 is just here for information purposes. We do not
   * The tool stores the decision.
   * If the decision is a rejection:
     * The tool sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE).
-    * The tool sends an email to the [[User|roles#user]] (or the [[ESG accountant|roles#esg-accountant]]), informing on the acceptance, using the "Registration rejection" [[email template|ema.-email-template-management]] 
+    * The tool sends an email to the [[[Visitor|roles#visitor]] (or the [[ESG accountant|roles#esg-accountant]]), informing on the rejection, using the "Registration rejection" [[email template|ema.-email-template-management]] 
   * If the decision is an acceptance:
     * The tool sets the state of the method application request state to "MethodApplicationAccepted", in table METHOD_REQUEST (previously named ENTITY_MODULE).
     * If it is the first time that one of the method application requests of the organisation has been accepted, then 
@@ -121,7 +121,7 @@ This screen from the version v1 is just here for information purposes. The corre
 
 ## ORG.05. User, ESG accountant or Network admin request to unregister an organisation
 
-An unregistered [[User|roles#user]] or an [[ESG accountant|roles#esg-accountant]] might want unregister their organisation. They cannot do this themselves, but can send a request.
+An [[ESG accountant|roles#esg-accountant]] might want unregister their organisation. They cannot do this themselves, but can send a request.
 
 Similarly, the [[Network admins|roles#network-admin]] can do the same (e.g. when they know that an organisation has ceased to exist.
 
