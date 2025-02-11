@@ -8,7 +8,7 @@ List of activities in the process
 * [ORG.02. Network admin evaluates request for using method](#org02-network-admin-evaluates-request-for-using-method)
 * [ORG.03. Network admin rejects accepted request for using method](#org03-network-admin-rejects-accepted-request-for-using-method)
 * [ORG.04. Network admin accepts rejected request for using method](#org04-network-admin-accepts-rejected-request-for-using-method)
-* [ORG.05. User, ESG accountant or Network admin request to unregister an organisation](#org05-user-esg-accountant-or-network-admin-request-to-unregister-an-organisation)
+* [ORG.05. ESG accountant or Network admin request to unregister an organisation](#org05-user-esg-accountant-or-network-admin-request-to-unregister-an-organisation)
 
 ***
 
@@ -119,7 +119,7 @@ This screen from the version v1 is just here for information purposes. The corre
 * The tool then sets the state of the method application request to "MethodApplicationRejected", in table METHOD_REQUEST (previously named ENTITY_MODULE). 
 
 
-## ORG.05. User, ESG accountant or Network admin request to unregister an organisation
+## ORG.05. ESG accountant or Network admin request to unregister an organisation
 
 An [[ESG accountant|roles#esg-accountant]] might want unregister their organisation. They cannot do this themselves, but can send a request.
 
