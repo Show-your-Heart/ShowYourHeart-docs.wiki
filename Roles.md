@@ -1,8 +1,8 @@
 These are roles that users can have. Each role has related functionality:
 
-### Superadmin
+### Governance admin
 
-Super admins work for the governing organisation. They have permissions to use all functionalities of the tool, and they also are responsible for:
+Governance admins work for the governing organisation. They have permissions to use all functionalities of the tool, and they also are responsible for:
   * Managing the master data (e.g. legal entity types, industry sectors).
   * Maintaining the core set of indicators.
   * Curating the complete set of indicators defined within the tool.
@@ -11,7 +11,7 @@ Super admins work for the governing organisation. They have permissions to use a
 ### Network admin
 
 Network admins are representatives of a network of social and solidarity economy (e.g. REAS Navarra, XES, Social Enterprise NL). They are responsible for:
-  * Defining the ESG accounting methods outside of the tool, and then requesting the _Super administrators_ to specify the methods within the tool. 
+  * Defining the ESG accounting methods outside of the tool, and then requesting the _Governance administrators_ to specify the methods within the tool. 
   * Supporting the _ESG accountants_ while they conduct the ESG accounting of their organisation.
   * Validating the data introduced by the _ESG accountants_ while applying the ESG accounting methods. 
   * When the auditing process is the responsibility of the network, the same user can be assigned the role of _Auditor_ (see notes for V3, below).
