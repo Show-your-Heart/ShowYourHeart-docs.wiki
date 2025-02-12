@@ -5,6 +5,14 @@
 # Data model
 Herein, we specify using diagrams and text, the data elements and relationships among them. 
 
+## Ongoing data model of Show your Heart v2
+
+![Ongoing data model of Show your Heart v2](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/XES-SB.svg?)
+[Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FXES-SB.svg)
+
+https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.drawio.png
+
+
 ## Current database of Show your Heart v1
 
 Find here the graphical model of the current database of Show your Heart v1 ([link](https://html-preview.github.io/?url=https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/ensenya_el_cor.html))
