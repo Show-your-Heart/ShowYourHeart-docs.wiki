@@ -3,6 +3,7 @@ These are roles that users can have. Each role has related functionality:
 ### Governance admin
 
 Governance admins work for the governing organisation. They have permissions to use all functionalities of the tool, and they also are responsible for:
+  * Create Network admins
   * Managing the master data (e.g. legal entity types, industry sectors).
   * Maintaining the core set of indicators.
   * Curating the complete set of indicators defined within the tool.
