@@ -19,7 +19,7 @@ Process map ([link](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/P
 
 Data model ([link](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/Data-model))
 
-[!Image](<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=701-1762&embed-host=share)
+[!Image](https://embed.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=701-1762&embed-host=share)
 
 
 
