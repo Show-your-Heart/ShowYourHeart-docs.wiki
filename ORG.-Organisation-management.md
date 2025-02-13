@@ -60,8 +60,7 @@ State | The state of the organisation’s registration record.
 ![**Login**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Login.png?)
 
 ### Organisation registration
-[View **Organisation registration** prototype in Figma](https://www.figma.com/design/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=251-763&t=czO6Wzozi2H58xM1-4)
-![**Organisation registration**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-Registro.png?)
+[View **Organisation registration** prototype in Figma](https://www.figma.com/proto/jeP6IRfuCojcG2tK5iNL1V/Ense%C3%B1a-el-Corazon?node-id=713-1797&t=GwP2aH5dqIHJ3Mxh-1)
 
 
 
