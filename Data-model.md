@@ -11,10 +11,9 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 [Edit model in draw.io](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.svg)
 
 
-
-
 ## Current database of Show your Heart v1
 
+https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20v1%20database.png
 Find here the graphical model of the current database of Show your Heart v1 ([link](https://html-preview.github.io/?url=https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/ensenya_el_cor.html))
 
 The following video presents an overview of the the database of Show your Heart v1. 
