@@ -5,7 +5,7 @@
 # Data model
 Herein, we specify using diagrams and text, the data elements and relationships among them. 
 
-## Ongoing data model of Show your Heart v2
+## Ongoing data model of Show your Heart v2
 
 ![Ongoing data model of Show your Heart v2](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.svg?)
 [Edit model in draw.io](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.svg)
