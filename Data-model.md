@@ -7,10 +7,10 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 
 ## Ongoing data model of Show your Heart v2
 
-![Ongoing data model of Show your Heart v2](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/XES-SB.svg?)
-[Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FXES-SB.svg)
+![Ongoing data model of Show your Heart v2](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.svg?)
+[Edit model in draw.io](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.svg)
 
-https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Show%20your%20Heart%20database%20model.drawio.png
+
 
 
 ## Current database of Show your Heart v1
