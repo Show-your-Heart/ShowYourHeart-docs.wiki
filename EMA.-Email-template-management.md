@@ -81,21 +81,16 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 Dear [CONTACT_NAME],
 
 We have received your request to register your organisation in Show your Heart, with the following information:
-  Organisation name: [ORGANISATION_NAME]
-  Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
-  Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
-  Organisation website: [ORGANISATION_WEBSITE]
-  Name of contact person: [CONTACT_NAME]
-  Phone number of contact person: [CONTACT_PHONE]
-  Email address of contact person: [CONTACT_EMAIL]
+* Organisation name: [ORGANISATION_NAME]
+* Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
+* Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
+* Organisation website: [ORGANISATION_WEBSITE]
+* Name of contact person: [CONTACT_NAME]
+* Phone number of contact person: [CONTACT_PHONE]
+* Email address of contact person: [CONTACT_EMAIL]
 
 You have also requested to use the following impact measurement methods:
-  [REQUESTED_METHOD] offered by [NETWORK_NAME]
-
-
-Cuando la hayamos gestionado recibiréis un correo informativo de como acceder a la plataforma.
-Si tenéis cualquier duda o comentario podéis contactar con nosotras respondiendo este mismo correo.
-Un saludo.
+* [REQUESTED_METHOD] offered by [NETWORK_NAME]
 
 When the administrators of the networks have processed your request, you will receive a response.
 You will receive a separate notification for each method you have requested to use.
@@ -108,16 +103,16 @@ Governance admin
 Dear [NETWORK_ADMIN_NAME]
 
 We have received a request by the following organisation:
-  Organisation name: [ORGANISATION_NAME]
-  Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
-  Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
-  Organisation website: [ORGANISATION_WEBSITE]
-  Name of contact person: [CONTACT_NAME]
-  Phone number of contact person: [CONTACT_PHONE]
-  Email address of contact person: [CONTACT_EMAIL]
+* Organisation name: [ORGANISATION_NAME]
+* Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
+* Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
+* Organisation website: [ORGANISATION_WEBSITE]
+* Name of contact person: [CONTACT_NAME]
+* Phone number of contact person: [CONTACT_PHONE]
+* Email address of contact person: [CONTACT_EMAIL]
 
 They have requested to use the following impact measurement method:
-  [REQUESTED_METHOD] offered by [NETWORK_NAME]
+* [REQUESTED_METHOD] offered by [NETWORK_NAME]
 
 Please assess this request in Show your Heart.
 
@@ -134,12 +129,12 @@ Governance admin
 
 [ENTITY_NAME], 
 Hemos recibido vuestra solicitud de acceso al módulo de balance/auditoría social con la siguiente información:
-  Nombre de la entidad: [ENTITY_NAME]
-  NIF de la entidad: [ENTITY_NIF]
-  Forma jurídica: [ENTITY_LEGAL_FORM]
-  Teléfono de contacto: [ENTITY_PHONE]
-  Correo de contacto: [ENTITY_EMAIL]
-  Dirección web de la entidad: [ENTITY_WEB]
+* Nombre de la entidad: [ENTITY_NAME]
+* NIF de la entidad: [ENTITY_NIF]
+* Forma jurídica: [ENTITY_LEGAL_FORM]
+* Teléfono de contacto: [ENTITY_PHONE]
+* Correo de contacto: [ENTITY_EMAIL]
+* Dirección web de la entidad: [ENTITY_WEB]
 
 Cuando la hayamos gestionado recibiréis un correo informativo de como acceder a la plataforma.
 Si tenéis cualquier duda o comentario podéis contactar con nosotras respondiendo este mismo correo.
@@ -151,8 +146,8 @@ Enhorabuena [ENTITY_NAME],
 Su solicitud de alta en el registro de la plataforma Enseña el corazón ha sido aceptada. Ya podéis enseñar el corazón!
 
 Para acceder a la plataforma os facilitamos vuestra clave de acceso:
-  Usuario: [USERNAME]
-  Contraseña: [PASSWORD]
+* Usuario: [USERNAME]
+* Contraseña: [PASSWORD]
 
 ## Registration rejection
 
