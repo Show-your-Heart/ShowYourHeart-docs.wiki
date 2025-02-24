@@ -9,7 +9,6 @@ This is a simple process that just consists of the definition of several templat
 -- | --
 Registration request | Email sent when a [Visitor](roles#visitor) attempts to register an organisation. See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
 Method request | Email sent to the Network admin when a [Visitor](roles#visitor) or an [ESG accountant](roles#esg-accountant) request using one of the methods offered by their network. See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
-Password recovery | Email sent when a user has forgotten their password (see the [Login](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#login) screen, link "Forgot your password?").
 
 ## Email templates managed by the Network admin
 
@@ -72,4 +71,95 @@ The Figma prototypes for this activity are not designed yet. We include snapshot
 
 
 
+***
 
+
+# Text of the email templates for the new version V2
+
+## Registration request
+
+Dear [CONTACT_NAME],
+
+We have received your request to register your organisation in Show your Heart, with the following information:
+  Organisation name: [ORGANISATION_NAME]
+  Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
+  Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
+  Organisation website: [ORGANISATION_WEBSITE]
+  Name of contact person: [CONTACT_NAME]
+  Phone number of contact person: [CONTACT_PHONE]
+  Email address of contact person: [CONTACT_EMAIL]
+
+You have also requested to use the following impact measurement methods:
+  [REQUESTED_METHOD] offered by [NETWORK_NAME]
+
+
+Cuando la hayamos gestionado recibiréis un correo informativo de como acceder a la plataforma.
+Si tenéis cualquier duda o comentario podéis contactar con nosotras respondiendo este mismo correo.
+Un saludo.
+
+When the administrators of the networks have processed your request, you will receive a response.
+You will receive a separate notification for each method you have requested to use.
+
+Kind regards.
+Governance admin
+
+## Method request
+
+Dear [NETWORK_ADMIN_NAME]
+
+We have received a request by the following organisation:
+  Organisation name: [ORGANISATION_NAME]
+  Fiscal number of organisation: [ORGANISATION_FISCAL_NUMBER]
+  Legal entity type: [ORGANISATION_LEGAL_ENTITY_TYPE]
+  Organisation website: [ORGANISATION_WEBSITE]
+  Name of contact person: [CONTACT_NAME]
+  Phone number of contact person: [CONTACT_PHONE]
+  Email address of contact person: [CONTACT_EMAIL]
+
+They have requested to use the following impact measurement method:
+  [REQUESTED_METHOD] offered by [NETWORK_NAME]
+
+Please assess this request in Show your Heart.
+
+Kind regards.
+Governance admin
+
+
+***
+
+
+# Text of the email templates in current version V1
+
+## Registration request
+
+[ENTITY_NAME], 
+Hemos recibido vuestra solicitud de acceso al módulo de balance/auditoría social con la siguiente información:
+  Nombre de la entidad: [ENTITY_NAME]
+  NIF de la entidad: [ENTITY_NIF]
+  Forma jurídica: [ENTITY_LEGAL_FORM]
+  Teléfono de contacto: [ENTITY_PHONE]
+  Correo de contacto: [ENTITY_EMAIL]
+  Dirección web de la entidad: [ENTITY_WEB]
+
+Cuando la hayamos gestionado recibiréis un correo informativo de como acceder a la plataforma.
+Si tenéis cualquier duda o comentario podéis contactar con nosotras respondiendo este mismo correo.
+Un saludo.
+
+## Registration acceptance
+
+Enhorabuena [ENTITY_NAME],
+Su solicitud de alta en el registro de la plataforma Enseña el corazón ha sido aceptada. Ya podéis enseñar el corazón!
+
+Para acceder a la plataforma os facilitamos vuestra clave de acceso:
+  Usuario: [USERNAME]
+  Contraseña: [PASSWORD]
+
+## Registration rejection
+
+[ENTITY_NAME],
+Su solicitud de alta a la plataforma Enseña el Corazón ha sido rechazada.
+
+Si tenéis cualquier pregunta no dudéis en contactarnos a [info@bsxes.org](https://balanc-social.jamgo.org/bs/info@bsxes.org) y os responderemos lo antes posible.
+
+Atentamente,
+Comisión de Balance Social de la XES. 
