@@ -128,6 +128,7 @@ Governance admin
 ## Registration request
 
 [ENTITY_NAME], 
+
 Hemos recibido vuestra solicitud de acceso al módulo de balance/auditoría social con la siguiente información:
 * Nombre de la entidad: [ENTITY_NAME]
 * NIF de la entidad: [ENTITY_NIF]
@@ -143,6 +144,7 @@ Un saludo.
 ## Registration acceptance
 
 Enhorabuena [ENTITY_NAME],
+
 Su solicitud de alta en el registro de la plataforma Enseña el corazón ha sido aceptada. Ya podéis enseñar el corazón!
 
 Para acceder a la plataforma os facilitamos vuestra clave de acceso:
@@ -152,6 +154,7 @@ Para acceder a la plataforma os facilitamos vuestra clave de acceso:
 ## Registration rejection
 
 [ENTITY_NAME],
+
 Su solicitud de alta a la plataforma Enseña el Corazón ha sido rechazada.
 
 Si tenéis cualquier pregunta no dudéis en contactarnos a [info@bsxes.org](https://balanc-social.jamgo.org/bs/info@bsxes.org) y os responderemos lo antes posible.
