@@ -42,6 +42,9 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
 - **secondarytopics**. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
 
+**Comments**
+- In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
+
 ## Section
 
 Survey sections can be related to a topic, but it is not mandatory.
