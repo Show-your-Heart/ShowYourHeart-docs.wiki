@@ -67,9 +67,9 @@ applicable to a given organisation. The formula can use references to other indi
 **Attributes for indirect indicators**
 - **Formula**. The formula shows how an indirect indicator is calculated.
 - **Category**. It defines what the indicator is used for. In version V1 only the _performance_ is supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES).
- - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”),
- - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
- - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
+  - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”),
+  - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
+  - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
 
 **Relationships for either direct or indirect indicators**
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
