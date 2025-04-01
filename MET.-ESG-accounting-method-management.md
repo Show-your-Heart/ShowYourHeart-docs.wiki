@@ -63,7 +63,7 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 
 **Attributes for direct indicators**
 - **Condition**. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
-applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). Optional.
+applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). Optional.
 
 **Attributes for indirect indicators**
 - **Formula**. The formula shows how an indirect indicator is calculated.
