@@ -9,6 +9,7 @@ This is a simple process that just consists of the definition of several templat
 -- | --
 Registration request ([read draft](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/EMA.-Email-template-management#registration-request)) | Email sent when a [Visitor](roles#visitor) attempts to register an organisation. See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
 Method request ([read draft](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/EMA.-Email-template-management#method-request))| Email sent to the Network admin when a [Visitor](roles#visitor) or an [ESG accountant](roles#esg-accountant) request using one of the methods offered by their network. See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
+Password recovery (no draft yet) | Email sent to any user who has forgotten their password.
 
 ## Email templates managed by the Network admin
 
