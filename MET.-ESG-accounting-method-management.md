@@ -30,8 +30,8 @@ An indicator is the definition of a measure that a method requests an organisati
 not meant to edit this id.
 - **Name**. Name of the indicator. E.g. “Average salary for men”
 - **Description**. A short description of the indicator
+- **Type**. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
 - **Datatype**. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see subsection _Relationships_, below).
-- **Type**. Whether the indicator is direct or indirect.
 
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
@@ -66,10 +66,13 @@ applicable to a given organisation. The formula can use references to other indi
 
 **Attributes for indirect indicators**
 - **Formula**. The formula shows how an indirect indicator is calculated.
-- **Category**. It defines what the indicator is used for. In version V1 only the _performance_ is supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES).
-  - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”),
+- **Category**. It defines what the indicator is used for. In version V1 only the _performance_ is supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). For each category, we also give an example of a possible formula associated to the indicator.
+  - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
+    - Example: gender_ratio: formula = women_staff / (total_staff)
   - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
+    - Example: gender_ratio_score: formula = IF gender_ratio < 0.15 THEN gender_ratio_score = 0 ELSE IF gender_ratio < 0.85 THEN gender_ratio_score = 10 * (gender_ratio - 0.15 ) / (0.85 - 0.15) ELSE gender_ratio_score = 10
   - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
+    - Example: xes_social_balance: IF total_score > 4 THEN xes_social_balance = True ELSE xes_social_balance = False
 
 **Relationships for either direct or indirect indicators**
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
@@ -77,14 +80,16 @@ applicable to a given organisation. The formula can use references to other indi
 - **formulas**. The set of indirect indicators that refer to this indicator in their formulas.
 
 **Relationships for direct indicators**
-- items. This indicates the set of items in a list that are available, in case the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+- **items**. This indicates the set of items in a list that are available, in case the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+
+**Relationships for indirect indicators**
+- **ind**. This is actually a derived relationship. The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The ind relationship makes the links to the operand indicators explicit in the database.
+
 
 **Constraints**
 - With regard to conditions, circular references should be avoided. E.g. the condition should not refer to the same direct indicator where the condition is being defined. Similarly, the conditions of two different direct indicators should not refer to each other.
 - It is only possible to create links of the type items when the indicator Datatype is sis _List multiple choice_, _List radiobutton_ or _List dropdown_.
-
-**Comments**
-- In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
+- With regard to formulas, circular references should be avoided. E.g. the formula should not refer to the same indirect indicator where the formula is being defined. Similarly, the formulas of two different indirect indicators should not refer to each other.
 
 ## Section
 
