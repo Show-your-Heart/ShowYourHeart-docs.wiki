@@ -33,7 +33,7 @@ not meant to edit this id.
 - **Datatype**. The data type of the values expected for this indicator. Enumerated options
 
 | Data type (EN)  | Data type (ES) | Explanation |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
 | Text long | Content Cell | A long string up to ??? characters |
 | Natural number | NA V1 | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
