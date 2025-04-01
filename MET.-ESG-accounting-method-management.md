@@ -28,6 +28,7 @@ An indicator is the definition of a measure that a method requests an organisati
 **Attributes for either direct or indirect indicators**
 - **Id**. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
 not meant to edit this id.
+- **Version**. The version of the indicator. Typically it will be a year, so a number should suffice, but this is open to discussion so perhaps we need a text string.
 - **Name**. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
 - **Description**. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
 - **Type**. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
@@ -76,8 +77,10 @@ applicable to a given organisation. The formula can use references to other indi
 
 **Relationships for either direct or indirect indicators**
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
+- **primarysubtopic**. Similar to the earlier one; used when refining the categorisation better. This relationship is optional.
 - **secondarytopics**. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
-- **formulas**. The set of indirect indicators that refer to this indicator in their formulas.
+- **secondarysubtopics**. Similar to the earlier one. This relationship is optional.
+- **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
 
 **Relationships for direct indicators**
 - **items**. This indicates the set of items in a list that are available, in case the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
