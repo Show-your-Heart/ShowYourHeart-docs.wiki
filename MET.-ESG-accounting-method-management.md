@@ -25,34 +25,34 @@ meant to edit this id.
 
 An indicator is the definition of a measure that a method requests an organisation to assess and report on during the ESG accounting. For instance, an indicator for the topic _"Diversity, equity and inclusion"_ could be the _"Gender pay gap"_. Indicators are composed of direct and indirect indicators. For instance,  _"Gender pay gap"_ is an indirect indicator, while the _"Average salary for men"_ and _"Average salary for women"_ are direct indicators.
 
-**Attributes**
+**Attributes for either direct or indirect indicators**
 - **Id**. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
 not meant to edit this id.
 - **Name**. Name of the indicator. E.g. “Average salary for men”
 - **Description**. A short description of the indicator
-- **Datatype**. The data type of the values expected for this indicator. Enumerated options
+- **Datatype**. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see subsection _Relationships_, below).
+- **Type**. Whether the indicator is direct or indirect.
 
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
 | Text long | Content Cell | A long string up to ??? characters |
-| Natural number | NA V1 | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
+| Natural number | _NA in V1_ | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
 | Integer number | Entero | A positive or negative number with no decimal, including zero (e.g. 0, 1, -1, 2, -2) |
 | Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary |
 | Real number | Decimal | A positive or negative number that can include decimals, including zero (e.g. 0, -2.54, 1000.33) |
 | Real gendered number| Género decimal | A real number that is asked for each gender: men, women, non-binary |
-| Yes No | Sí/No | An enumerated datatype that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. It should be translated to all languages |
+| Yes No | Sí/No | An enumerated list that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. It should be translated to all languages |
 | Range | Rango | ??????? |
 | Weight | Peso | ??????? |
 | Date | Fecha | A date dd/mm/yyyy; it can be rendered in the interface of the surveys as a calendar component |
 | Document | Documento | A file that can be uploaded to the tool from the computer of the user |
-| List multiple choice | Lista (selección múltiple) | aaaaaa |
+| List multiple choice | Lista (selección múltiple) | A user-defined enumerated list |
 | List radiobutton | Lista (radio) | aaaaaa |
 | List dropdown | Lista (desplegable) | aaaaaa |
 | Literal | Literal | ??????? |
 | Sector | Sector | ??????? |
 | Group of percentages | Grupo de porcentajes | ??????? |
-
 
 - **PreUnit**. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
 “12.50” meant to be displayed as “C 12.50.” Other examples are “C”, “$”
@@ -60,9 +60,28 @@ not meant to edit this id.
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
 
-**Relationships**
+**Attributes for direct indicators**
+- **Condition**. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
+applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). Optional.
+
+**Attributes for indirect indicators**
+- **Formula**. The formula shows how an indirect indicator is calculated.
+- **Category**. It defines what the indicator is used for. In version V1 only the _performance_ is supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES).
+ - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”),
+ - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
+ - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
+
+**Relationships for either direct or indirect indicators**
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
 - **secondarytopics**. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
+- **formulas**. The set of indirect indicators that refer to this indicator in their formulas.
+
+**Relationships for direct indicators**
+- items. This indicates the set of items in a list that are available, in case the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+
+**Constraints**
+- With regard to conditions, circular references should be avoided. E.g. the condition should not refer to the same direct indicator where the condition is being defined. Similarly, the conditions of two different direct indicators should not refer to each other.
+- It is only possible to create links of the type items when the indicator Datatype is sis _List multiple choice_, _List radiobutton_ or _List dropdown_.
 
 **Comments**
 - In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
