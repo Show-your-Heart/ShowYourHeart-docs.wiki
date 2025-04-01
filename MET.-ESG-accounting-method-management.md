@@ -9,13 +9,13 @@ The Governance Admin will maintain a taxonomy of ESG topics.
 
 An ESG Topic is a category that helps group indicators that relate to the same phenomenon. For instance, a topic named _"Environmental impact"_ could groups indicators concerning annual CO2 emissions, annual electricity consumption, and annual waste produced by the organisation. 
 
-The tool will have a single, universal taxonomy of ESG topics, that is not dependent on the network.
+The tool will have a single, universal taxonomy of ESG topics, that is not dependent on the network. 
 
 **Attributes**
 - **Id**. It is an identifier of the topic, just to later use it for reference and links within the database. The user is not
 meant to edit this id.
-- **Name**. The name of the topic. E.g. _“Environmental impact”_
-- **Description**. Brief explanation of the topic.
+- **Name**. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
+- **Description**. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
 
 **Comments**
 - Ideally, we will be able to define a taxonomy before the migration of the Show your Heart database from V1 to V2.
@@ -28,8 +28,8 @@ An indicator is the definition of a measure that a method requests an organisati
 **Attributes for either direct or indirect indicators**
 - **Id**. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
 not meant to edit this id.
-- **Name**. Name of the indicator. E.g. “Average salary for men”
-- **Description**. A short description of the indicator
+- **Name**. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
+- **Description**. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
 - **Type**. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
 - **Datatype**. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see subsection _Relationships_, below).
 
@@ -42,14 +42,14 @@ not meant to edit this id.
 | Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary |
 | Real number | Decimal | A positive or negative number that can include decimals, including zero (e.g. 0, -2.54, 1000.33) |
 | Real gendered number| Género decimal | A real number that is asked for each gender: men, women, non-binary |
-| Yes No | Sí/No | An enumerated list that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. It should be translated to all languages |
+| Yes No | Sí/No | An enumerated list that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. The options should be translatable to all languages in the tool |
 | Range | Rango | ??????? |
 | Weight | Peso | ??????? |
 | Date | Fecha | A date dd/mm/yyyy; it can be rendered in the interface of the surveys as a calendar component |
 | Document | Documento | A file that can be uploaded to the tool from the computer of the user |
-| List multiple choice | Lista (selección múltiple) | A user-defined enumerated list |
-| List radiobutton | Lista (radio) | aaaaaa |
-| List dropdown | Lista (desplegable) | aaaaaa |
+| List multiple choice | Lista (selección múltiple) | A user-defined enumerated list that is rendered in the interfce of the surveys as a list of checkboxes. The options should be translatable to all languages in the tool. |
+| List radiobutton | Lista (radio) | A user-defined enumerated list that is rendered in the interfce of the surveys as a list of radiobuttons. The options should be translatable to all languages in the tool. |
+| List dropdown | Lista (desplegable) | A user-defined enumerated list that is rendered in the interfce of the surveys as a dropdown list. The options should be translatable to all languages in the tool. |
 | Literal | Literal | ??????? |
 | Sector | Sector | ??????? |
 | Group of percentages | Grupo de porcentajes | ??????? |
