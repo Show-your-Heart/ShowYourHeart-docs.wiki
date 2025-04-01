@@ -30,8 +30,27 @@ An indicator is the definition of a measure that a method requests an organisati
 not meant to edit this id.
 - **Name**. Name of the indicator. E.g. “Average salary for men”
 - **Description**. A short description of the indicator
-- **Datatype**. The data type of the values expected for this indicator. Enumerated options{text; double; date;
-boolean; singlechoice; multiplechoice}
+- **Datatype**. The data type of the values expected for this indicator. Enumerated options
+| Data type (EN)  | Data type (ES) | Explanation |
+| ------------- | ------------- |
+| Text short | Texto corto | A short string up to ??? characters |
+| Text long | Content Cell | A long string up to ??? characters |
+| aaaaaa | aaaaaa | aaaaaa |
+| aaaaaa | aaaaaa | aaaaaa |
+| aaaaaa | aaaaaa | aaaaaa |
+| aaaaaa | aaaaaa | aaaaaa |
+
+  - Text short
+  - 
+  - 
+  - Integer gendered
+  - Real 
+  - Real gendered
+  - Yes No
+  - Range
+  - Weight
+  - 
+  - 
 - **PreUnit**. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
 “12.50” meant to be displayed as “C 12.50.” Other examples are “C”, “$”
 - **PostUnit**. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
