@@ -35,22 +35,24 @@ not meant to edit this id.
 | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
 | Text long | Content Cell | A long string up to ??? characters |
-| aaaaaa | aaaaaa | aaaaaa |
-| aaaaaa | aaaaaa | aaaaaa |
-| aaaaaa | aaaaaa | aaaaaa |
-| aaaaaa | aaaaaa | aaaaaa |
+| Natural number | NA V1 | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
+| Integer number | Entero | A positive or negative number with no decimal, including zero (e.g. 0, 1, -1, 2, -2) |
+| Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary |
+| Real number | Decimal | A positive or negative number that can include decimals, including zero (e.g. 0, -2.54, 1000.33) |
+| Real gendered number| Género decimal | A real number that is asked for each gender: men, women, non-binary |
+| Yes No | Sí/No | An enumerated datatype that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. It should be translated to all languages |
+| Range | Rango | ??????? |
+| Weight | Peso | ??????? |
+| Date | Fecha | A date dd/mm/yyyy; it can be rendered in the interface of the surveys as a calendar component |
+| Document | Documento | A file that can be uploaded to the tool from the computer of the user |
+| List multiple choice | Lista (selección múltiple) | aaaaaa |
+| List radiobutton | Lista (radio) | aaaaaa |
+| List dropdown | Lista (desplegable) | aaaaaa |
+| Literal | Literal | ??????? |
+| Sector | Sector | ??????? |
+| Group of percentages | Grupo de porcentajes | ??????? |
 
-  - Text short
-  - 
-  - 
-  - Integer gendered
-  - Real 
-  - Real gendered
-  - Yes No
-  - Range
-  - Weight
-  - 
-  - 
+
 - **PreUnit**. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
 “12.50” meant to be displayed as “C 12.50.” Other examples are “C”, “$”
 - **PostUnit**. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
