@@ -31,6 +31,7 @@ not meant to edit this id.
 - **Name**. Name of the indicator. E.g. “Average salary for men”
 - **Description**. A short description of the indicator
 - **Datatype**. The data type of the values expected for this indicator. Enumerated options
+
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
