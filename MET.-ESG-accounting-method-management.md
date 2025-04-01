@@ -55,7 +55,7 @@ not meant to edit this id.
 | Group of percentages | Grupo de porcentajes | ??????? |
 
 - **PreUnit**. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
-“12.50” meant to be displayed as “C 12.50.” Other examples are “C”, “$”
+“12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
 - **PostUnit**. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
@@ -72,7 +72,7 @@ applicable to a given organisation. The formula can use references to other indi
   - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
     - Example: gender_ratio_score: formula = IF gender_ratio < 0.15 THEN gender_ratio_score = 0 ELSE IF gender_ratio < 0.85 THEN gender_ratio_score = 10 * (gender_ratio - 0.15 ) / (0.85 - 0.15) ELSE gender_ratio_score = 10
   - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
-    - Example: xes_social_balance: IF total_score > 4 THEN xes_social_balance = True ELSE xes_social_balance = False
+    - Example: xes_social_balance_label: IF total_score > 4 THEN xes_social_balance_label = True ELSE xes_social_balance_label = False
 
 **Relationships for either direct or indirect indicators**
 - **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
