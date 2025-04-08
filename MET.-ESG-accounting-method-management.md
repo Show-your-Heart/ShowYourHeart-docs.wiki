@@ -87,6 +87,9 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 
 **Example to clarify the _used_in_ and needed _relationships_**
 
+![Example](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Example_used_in_needed.png?)
+
+
 For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
 - _Id_: number_member_workers ${{\color{Grey}{(earlier\ q0105)}}}\$  
