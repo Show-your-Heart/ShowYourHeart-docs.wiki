@@ -85,7 +85,7 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 - **related_methods**: ESG method :arrow_upper_right:. It points to the set of methods that use this indicator.
 
 
-**Example to clarify the _used_in_ and needed _relationships_**
+**Example to clarify the _used_in_ and _needed_ relationships**
 
 ![Example](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/data/Example_used_in_needed.png?)
 
