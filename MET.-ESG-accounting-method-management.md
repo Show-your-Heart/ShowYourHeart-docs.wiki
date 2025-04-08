@@ -46,7 +46,7 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
     - Example: xes_social_balance_label: IF total_score > 4 THEN xes_social_balance_label = True ELSE xes_social_balance_label = False
 - **Datatype**: enumerated. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see _list_ in the subsection _Relationships_, below).
 
-% https://stackoverflow.com/questions/43591906/nested-tables-in-markdown I could use this trick to have nested tables
+[//]: # (https://stackoverflow.com/questions/43591906/nested-tables-in-markdown I could use this trick to have nested tables)
 
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
