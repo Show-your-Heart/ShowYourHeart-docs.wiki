@@ -5,7 +5,7 @@
 
 ## Topic
 
-The Governance Admin will maintain a taxonomy of ESG topics. 
+The Governance Admin will maintain a taxonomy of ESG topics. Informally, a taxonomy is a tree of categories; think of a folder structure.
 
 An ESG Topic is a category that helps group indicators that relate to the same phenomenon. For instance, a topic named _"Environmental impact"_ could groups indicators concerning annual CO2 emissions, annual electricity consumption, and annual waste produced by the organisation. 
 
@@ -17,6 +17,9 @@ meant to edit this id.
 - **Name**. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
 - **Description**. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
 
+**Attributes**
+- **parent_topic**. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
+
 **Comments**
 - Ideally, we will be able to define a taxonomy before the migration of the Show your Heart database from V1 to V2.
 - However, in order to make the migration easier, we could migrate the current _Blocks_ from V1 to _Topics_ in V2.
@@ -26,13 +29,13 @@ meant to edit this id.
 An indicator is the definition of a measure that a method requests an organisation to assess and report on during the ESG accounting. For instance, an indicator for the topic _"Diversity, equity and inclusion"_ could be the _"Gender pay gap"_. Indicators are composed of direct and indirect indicators. For instance,  _"Gender pay gap"_ is an indirect indicator, while the _"Average salary for men"_ and _"Average salary for women"_ are direct indicators.
 
 **Attributes for either direct or indirect indicators**
-- **Id**. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
-not meant to edit this id.
-- **Version**. The version of the indicator. Typically it will be a year, so a number should suffice, but this is open to discussion so perhaps we need a text string.
-- **Name**. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
-- **Description**. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
-- **Type**. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
-- **Datatype**. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see subsection _Relationships_, below).
+- **Id**: string. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
+not meant to edit this id. E.g. "number_member_workers". Until now, REAS has used non-mnemonic identifiers for direct indicators (a.k.a. questions; e.g. "q0105") and indirect indicators (a.k.a. indicators; e.g. "ind1"). We now propose to use mnemonic indicators that help the user quickly recall or understand what indicator the identifier refers to (e.g. "q0105" --> "number_member_workers", and "ind1" --> "total_people_by_gender").
+- **Version**: string. The version of the indicator. Typically it will be a year, so a number should suffice, but this is open to discussion so perhaps we need a text string.
+- **Name**: string. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
+- **Description**: string. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
+- **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
+- **Datatype**: enumerated. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see _list_ in the subsection _Relationships_, below).
 
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
@@ -82,11 +85,11 @@ applicable to a given organisation. The formula can use references to other indi
 - **secondarysubtopics**. Similar to the earlier one. This relationship is optional.
 - **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
 
-**Relationships for direct indicators**
-- **items**. This indicates the set of items in a list that are available, in case the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+**Relationships for either direct or indirect indicators**
+- **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
 
 **Relationships for indirect indicators**
-- **ind**. This is actually a derived relationship. The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The ind relationship makes the links to the operand indicators explicit in the database.
+- **ind**. This is actually a derived relationship, and thus it is redundant (but useful). The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The _ind_ relationship makes the links to the operand indicators explicit in the database.
 
 
 **Constraints**
