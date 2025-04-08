@@ -17,7 +17,7 @@ meant to edit this id.
 - **Name**. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
 - **Description**. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
 
-**Attributes**
+**Relationships**
 - **parent_topic**. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
 
 **Comments**
