@@ -35,6 +35,8 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 - :arrow_upper_right: **primarytopic**: Topic. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of structuring the indicators according to their primary topic. This relationship is mandatory.
 - :arrow_upper_right: (**secondarytopics**): Topic. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
 - **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
+  - _direct_: An indicator whose value can be directly extracted from a source; e.g. that can be asked to a stakeholder through a survey question. In V1, _Direct indicator_s are referred to as _Question_s.
+  - _indirect_: An indicator whose value needs to be calculated based on the values of other indicators; i.e. they have a formula that refers to other direct or indirect indicators. In V1, _Indirect indicator_s are referred to as _Indicator_s.
 - **Category**: enumerated. Only for _Indirect indicator_. It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
   - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
     - Example: gender_ratio: formula = women_staff / (total_staff)
@@ -82,7 +84,28 @@ applicable to a given organisation. The formula can use references to other indi
 - **needed**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. This is actually a derived relationship, and thus it is redundant (but useful). It is redundant because the formula already defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string, so this relationship makes the links to the operand indicators explicit in the database. Also, we should also point to the indicators that are needed by the needed indicators; whether we use this same relationship or a different one (to be able to distinguish the _immediate_ from the _distant_ needed indicators) is to be discussed. See the example below.
 
 **Example to clarify the _used_in_ and needed _relationships_**
+For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
+- _Id_: number_member_workers (earlier q0105)
+  - _Type_: direct
+  - _used_in_immediate_: total_workers, total_workers_by_gender, percentage_workers_by_gender, electricity_per_worker (earlier ind118, ind169, ind4203)
+- _Id_: number_non_member_workers (earlier q0106):
+  - _Type_: direct
+  - _used_in_: total_workers
+- _Id_: total_workers (earlier ind118):
+  - _Type_: direct  
+  - _Formula_: number_member_workers.all + number_non_member_workers.all (earlier total_q0105 + total_q0106)
+- _Id_: total_workers_by_gender (earlier ind169)
+  - _Type_: indirect
+  - _Formula_: number_member_workers + number_non_member_workers (earlier q0105 + q0106)
+- _Id_: percentage_workers_by_gender (earlier ind495)
+  - _Type_: indirect
+  - _Formula_: total_workers_by_gender / total_workers (earlier ind169/ind118)
+- _Id_: total_electricity_consumed_KWh (earlier q4202)
+  - _Type_: direct
+- _Id_: electricity_per_worker (earlier ind4203 -it does not exist now, but to be consistent I invented it-)
+  - _Type_: indirect
+  - _Formula_: total_electricity_consumed_KWh / total_workers
 
 **Constraints**
 - With regard to conditions, circular references should be avoided. E.g. the condition should not refer to the same direct indicator where the condition is being defined. Similarly, the conditions of two different direct indicators should not refer to each other.
