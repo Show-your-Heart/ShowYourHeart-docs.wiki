@@ -27,13 +27,12 @@ meant to edit this id.
 An indicator is the definition of a measure that a method requests an organisation to assess and report on during the ESG accounting. For instance, an indicator for the topic _"Diversity, equity and inclusion"_ could be the _"Gender pay gap"_. Indicators are composed of direct and indirect indicators. For instance,  _"Gender pay gap"_ is an indirect indicator, while the _"Average salary for men"_ and _"Average salary for women"_ are direct indicators.
 
 **Fields**
-- **Id**: text :key:. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
-not meant to edit this id. E.g. "number_member_workers". Until now, REAS has used non-mnemonic identifiers for direct indicators (a.k.a. questions; e.g. "q0105") and indirect indicators (a.k.a. indicators; e.g. "ind1"). We now propose to use mnemonic indicators that help the user quickly recall or understand what indicator the identifier refers to (e.g. "q0105" --> "number_member_workers", and "ind1" --> "total_people_by_gender"). _Id_ and _Version_ are a compound identifier of _Indicator_.
+- **Id**: text :key:. It is an identifier of the indicator. E.g. "number_member_workers". Until now, REAS has used non-mnemonic identifiers for direct indicators (a.k.a. questions; e.g. "q0105") and indirect indicators (a.k.a. indicators; e.g. "ind1"). We now propose to use mnemonic indicators that help the user quickly recall or understand what indicator the identifier refers to (e.g. "q0105" --> "number_member_workers", and "ind1" --> "total_people_by_gender"). _Id_ and _Version_ are a compound identifier of _Indicator_.
 - **Version**: text :key:. The version of the indicator. Typically it will be a year, so a number could suffice, but this is open to discussion so perhaps we need a text string. _Id_ and _Version_ are a compound identifier of _Indicator_.
 - **Name**: text. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
 - (**Description**): text. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
 - :arrow_upper_right: **primarytopic**: Topic. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of structuring the indicators according to their primary topic. This relationship is mandatory.
-- :arrow_upper_right: (**secondarytopics**): Topic. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
+- (**secondarytopics**): Topic :arrow_upper_right:. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
 - **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
   - _direct_: An indicator whose value can be directly extracted from a source; e.g. that can be asked to a stakeholder through a survey question. In V1, _Direct indicator_s are referred to as _Question_s.
   - _indirect_: An indicator whose value needs to be calculated based on the values of other indicators; i.e. they have a formula that refers to other direct or indirect indicators. In V1, _Indirect indicator_s are referred to as _Indicator_s.
@@ -134,3 +133,30 @@ Survey sections can be related to a topic, but it is not mandatory.
 
 A section related to a topic can contain questions related or unrelated to that topic. In case the question is not related to the topic, we can show a small warning, but it is just merely informative.
  
+## ESG accounting method
+
+A specification of how ESG accounting should be performed, according to the _Network admin_s who created the method. This includes the specifications of indicators, stakeholder groups, surveys, validation rules, certification levels, etc. But a method might also include guidelines on, for example, the reporting format or on whether the results of an accounting have to be published.
+
+Examples of ESG accounting methods used within REAS are the Social Audit of REAS Euskadi, the Social Audit of REAS Navarra, and the Social Balance of XES. Examples of ESG accounting methods outside REAS are the B Impact Assessment by B Labs, the Common Good Balance Sheet by Economy for the Common Good, the GRI Standards by the Global Reporting Initiative, UN Global Compact by the United Nations, etc.
+
+Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, sustainability reporting.
+
+**Fields**
+
+- **Id**: text :key:. It is an identifier of the method. E.g. "XES_social_balance".
+- **Name**: text. The name of the method. E.g. "XES Social Balance" and "Balance Social de la XES". It should be translatable to all languages of the tool.
+- **Description**: text. A short description of the method. E.g. "Complete Social Balance. In addition to the basic questions, it includes qualitative questions to delve deeper into certain aspects and job-related questionnaires that should be sent to employees at each organization." It should be translatable to all languages of the tool.
+- **network_owner**: Network :arrow_upper_right:. The network that is responsible for the creation and maintenance of this method.
+- **network_users**: Network :arrow_upper_right:. The networks that is offer this method to their members.
+- **surveys**: Survey:arrow_upper_right:. The set of surveys the method defines to collect the values of direct indicators from stakeholder groups. It includes both single-stakeholder and multiple-stakeholder surveys. When listing the surveys of a method in the user interface, it would be nice to show the name of the survey and the number of questions (direct indicators) it contains.
+- **UnitOfAnalysis**: enumerated. It indicated whether the method is intended to measure the impact of organisations or projects. So, possible values are:
+  - _organisation_: When the method assesses the impact of organisations. E.g. this is the case of the Social Balance of XES or the Social Audit of REAS Euskadi.
+  - _project_:  When the method assesses the impact of projects. E.g. this is the case of the Communitary Balance of XES.
+- **MethodDocumentation**: File. A PDF document describing how to apply the method. For the moment, we can do fine with a single document in a single language. In the future, it should be possible to have more than one file, each in a different language.
+- **Active**: Boolean. It indicates whether the method is in use and thus should be available to _Visitor_s and _ESG accountant_s so they can request networks to support them in applying it.
+
+**Constraints**
+
+- The network linked by _network_owner_ is included in the set of _network_users_.
+
+
