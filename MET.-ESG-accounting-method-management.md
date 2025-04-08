@@ -72,16 +72,14 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 - (**PostUnit**): Unit :arrow_upper_right:. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
+- :arrow_upper_right: **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
 - (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
 applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
 - **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
-
+-(**validations**): Validation :arrow_upper_right:. A derived and redundant relationship to link all the validations that refer to this indicator. The indicator _Id_s are referred in the logical formula of the validation, but this relationship keeps an explicit link so they are easier to find. In the Figma prototype several fields of the validations are embedded in the screen that presents and allows editing indicators; but indicators and validations are actually separate concept (tables).
 **Relationships for either direct or indirect indicators**
-- :arrow_upper_right: **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
-- :arrow_upper_right: **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
-
-**Relationships for indirect indicators**
-- :arrow_upper_right: **ind**. This is actually a derived relationship, and thus it is redundant (but useful). The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The _ind_ relationship makes the links to the operand indicators explicit in the database.
+- (**used_in**): Indicator :arrow_upper_right:. This derived and redundant relationship points to the set of indirect indicators that refer to this indicator in their formulas. In other words, it points to the set of indirect indicators that use this indicator to calculate their value. In the Figma prototype, this is referred to as "Related indicators".
+- (**needed**): Indicator :arrow_upper_right:. Only for _Indirect indicator_. This is actually a derived relationship, and thus it is redundant (but useful). It is redundant because the formula already defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string, so this relationship makes the links to the operand indicators explicit in the database.
 
 
 **Constraints**
