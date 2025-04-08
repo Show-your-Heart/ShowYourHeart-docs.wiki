@@ -82,7 +82,7 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 - (**used_in_distant**): Indicator :arrow_upper_right:. This derived and redundant relationship points to the set of indirect indicators that do not refer to this indicator in their formulas, but still use the value because, in the chain of indirect indicators that rely on other indicators, we eventually arrive at this indicator. In the Figma prototype, this is referred to as "Related indicators" and they appear in blue bubbles.
 - **needs_immediate**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. It is the opposite direction to _used_in_immediate_. This derived and redundant relationship points to the set of indicators that this indirect indicator refers to in its formula. It is redundant because the formula already defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string, so this relationship makes the links to the operand indicators explicit in the database. 
 - **needs_distant**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. This derived and redundant relationship is similar to _needs_immediate_ but now it points to the set of indicators in the chain that this indirect indicator eventually needs, despite not referring to them in the formula.
-_ **related_methods**: ESG method :arrow_upper_right:. It points to the set of methods that use this indicator.
+- **related_methods**: ESG method :arrow_upper_right:. It points to the set of methods that use this indicator.
 
 
 **Example to clarify the _used_in_ and needed _relationships_**
