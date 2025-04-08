@@ -11,14 +11,12 @@ An ESG Topic is a category that helps group indicators that relate to the same p
 
 The tool will have a single, universal taxonomy of ESG topics, that is not dependent on the network. 
 
-**Attributes**
-- **Id**. It is an identifier of the topic, just to later use it for reference and links within the database. The user is not
+**Fields**
+- :key: **Id**: string. It is an identifier of the topic, just to later use it for reference and links within the database. The user is not
 meant to edit this id.
-- **Name**. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
-- **Description**. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
-
-**Relationships**
-- :arrow_upper_right: **parent_topic**. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
+- **Name**: string. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
+- **Description**: string. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
+- :arrow_upper_right: **parent_topic**: 0..1 Topic. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
 
 **Comments**
 - Ideally, we will be able to define a taxonomy before the migration of the Show your Heart database from V1 to V2.
