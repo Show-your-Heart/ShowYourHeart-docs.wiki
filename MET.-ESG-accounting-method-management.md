@@ -18,7 +18,7 @@ meant to edit this id.
 - **Description**. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
 
 **Relationships**
-- **parent_topic**. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
+- :arrow_upper_right: **parent_topic**. It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
 
 **Comments**
 - Ideally, we will be able to define a taxonomy before the migration of the Show your Heart database from V1 to V2.
@@ -79,17 +79,13 @@ applicable to a given organisation. The formula can use references to other indi
     - Example: xes_social_balance_label: IF total_score > 4 THEN xes_social_balance_label = True ELSE xes_social_balance_label = False
 
 **Relationships for either direct or indirect indicators**
-- **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of tructuring the indicators according to their primary topic. This relationship is mandatory.
-- **primarysubtopic**. Similar to the earlier one; used when refining the categorisation better. This relationship is optional.
-- **secondarytopics**. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
-- **secondarysubtopics**. Similar to the earlier one. This relationship is optional.
-- **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
-
-**Relationships for either direct or indirect indicators**
-- **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+- :arrow_upper_right: **primarytopic**. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of structuring the indicators according to their primary topic. This relationship is mandatory.
+- :arrow_upper_right: **secondarytopics**. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
+- :arrow_upper_right: **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
+- :arrow_upper_right: **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
 
 **Relationships for indirect indicators**
-- **ind**. This is actually a derived relationship, and thus it is redundant (but useful). The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The _ind_ relationship makes the links to the operand indicators explicit in the database.
+- :arrow_upper_right: **ind**. This is actually a derived relationship, and thus it is redundant (but useful). The formula defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string. The _ind_ relationship makes the links to the operand indicators explicit in the database.
 
 
 **Constraints**
