@@ -35,6 +35,8 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 - **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
 - **Datatype**: enumerated. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see _list_ in the subsection _Relationships_, below).
 
+% https://stackoverflow.com/questions/43591906/nested-tables-in-markdown I could use this trick to have nested tables
+
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
@@ -56,9 +58,9 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 | Sector | Sector | ??????? |
 | Group of percentages | Grupo de porcentajes | ??????? |
 
-- **PreUnit**. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
+- **PreUnit**: Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
 “12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
-- **PostUnit**. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
+- **PostUnit**: Unit. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
 
