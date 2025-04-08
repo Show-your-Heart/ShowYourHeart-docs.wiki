@@ -12,10 +12,10 @@ An ESG Topic is a category that helps group indicators that relate to the same p
 The tool will have a single, universal taxonomy of ESG topics, that is not dependent on the network. 
 
 **Fields**
-- **Id**: string :key: . It is an identifier of the topic, just to later use it for reference and links within the database. The user is not
+- **Id**: text :key: . It is an identifier of the topic, just to later use it for reference and links within the database. The user is not
 meant to edit this id.
-- **Name**: string. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
-- **Description**: string. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
+- **Name**: text. The name of the topic. E.g. _“Environmental impact”_. The _Name_ should be translatable to all languages in the tool.
+- **Description**: text. Brief explanation of the topic. The _Description_ should be translatable to all languages in the tool.
 - (**parent_topic**): Topic :arrow_upper_right: . It is an identifier of the parent topic. It is a reflective relationship that allows creating a taxonomy. As an initial policy, we recommend using at most two levels in the taxonomy of topics (i.e. topics and subtopics). Later, if needed, the Governance admin can create more levels. However, the tool should not prevent this; it is rather a recommendation.
 
 **Comments**
@@ -26,12 +26,12 @@ meant to edit this id.
 
 An indicator is the definition of a measure that a method requests an organisation to assess and report on during the ESG accounting. For instance, an indicator for the topic _"Diversity, equity and inclusion"_ could be the _"Gender pay gap"_. Indicators are composed of direct and indirect indicators. For instance,  _"Gender pay gap"_ is an indirect indicator, while the _"Average salary for men"_ and _"Average salary for women"_ are direct indicators.
 
-**Attributes for either direct or indirect indicators**
-- :key: **Id**: string. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
+**Fields**
+- **Id**: text :key:. It is an identifier of the indicator, just to later use it for reference and links within the database. The user is
 not meant to edit this id. E.g. "number_member_workers". Until now, REAS has used non-mnemonic identifiers for direct indicators (a.k.a. questions; e.g. "q0105") and indirect indicators (a.k.a. indicators; e.g. "ind1"). We now propose to use mnemonic indicators that help the user quickly recall or understand what indicator the identifier refers to (e.g. "q0105" --> "number_member_workers", and "ind1" --> "total_people_by_gender"). _Id_ and _Version_ are a compound identifier of _Indicator_.
-- :key: **Version**: string. The version of the indicator. Typically it will be a year, so a number could suffice, but this is open to discussion so perhaps we need a text string. _Id_ and _Version_ are a compound identifier of _Indicator_.
-- **Name**: string. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
-- **Description**: string. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
+- **Version**: text :key:. The version of the indicator. Typically it will be a year, so a number could suffice, but this is open to discussion so perhaps we need a text string. _Id_ and _Version_ are a compound identifier of _Indicator_.
+- **Name**: text. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
+- **Description**: text. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
 - **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
 - **Datatype**: enumerated. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see _list_ in the subsection _Relationships_, below).
 
@@ -58,19 +58,19 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 | Sector | Sector | ??????? |
 | Group of percentages | Grupo de porcentajes | ??????? |
 
-- **PreUnit**: Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
+- (**PreUnit**): Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
 “12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
-- **PostUnit**: Unit. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
+- (**PostUnit**): Unit :arrow_upper_right:. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
 
 **Attributes for direct indicators**
-- **Condition**. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
-applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). Optional.
+- (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
+applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
 
 **Attributes for indirect indicators**
-- **Formula**. The formula shows how an indirect indicator is calculated.
-- **Category**. It defines what the indicator is used for. In version V1 only the _performance_ is supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). For each category, we also give an example of a possible formula associated to the indicator.
+- **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
+- **Category**: enumerated. `Only for _Indirect indicator_.` It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
   - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
     - Example: gender_ratio: formula = women_staff / (total_staff)
   - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
