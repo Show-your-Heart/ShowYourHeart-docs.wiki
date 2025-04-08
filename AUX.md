@@ -27,4 +27,5 @@ $\textcolor{green}{\textbf{Comment to discuss with user group}}$
 ![**Error**](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/UI/00-2-RegistroError.png?)
 
 ## Symbols
+
 https://gist.github.com/rxaviers/7360908 
