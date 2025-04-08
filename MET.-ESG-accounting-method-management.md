@@ -69,14 +69,12 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 | Sector | Sector | ??????? |
 | Group of percentages | Grupo de porcentajes | ??????? |
 
-- (**PreUnit**): Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of
-“12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
+- (**PreUnit**): Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of “12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
 - (**PostUnit**): Unit :arrow_upper_right:. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
 - :arrow_upper_right: **list**. This indicates the list of options that are available as values for this indicator. This is only applicable when the indicator datatype is _List multiple choice_, _List radiobutton_ or _List dropdown_.
-- (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
-applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
+- (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
 - **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
 -(**validations**): Validation :arrow_upper_right:. A derived and redundant relationship to link all the validations that refer to this indicator. The indicator _Id_s are referred in the logical formula of the validation, but this relationship keeps an explicit link so they are easier to find. In the Figma prototype several fields of the validations are embedded in the screen that presents and allows editing indicators; but indicators and validations are actually separate concept (tables).
 **Relationships for either direct or indirect indicators**
@@ -90,10 +88,9 @@ applicable to a given organisation. The formula can use references to other indi
 
 For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
-- _Id_: number_member_workers # (earlier q0105)
+- _Id_: number_member_workers <code style="color : ligthskyblue">text</code> (earlier q0105)
   - _Type_: direct
-  - _used_in_immediate_: total_workers, total_workers_by_gender 
-# (earlier ind118, ind169)
+  - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
   - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
 - _Id_: number_non_member_workers (earlier q0106):
   - _Type_: direct
