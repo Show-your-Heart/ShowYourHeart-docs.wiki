@@ -91,33 +91,33 @@ For each indicator, we just show the new mnemonic identifier _Id_, the old ident
 - _Id_: number_member_workers ${{\color{Grey}{(earlier\ q0105)}}}\$  
   - _Type_: direct
   - _used_in_immediate_: total_workers, total_workers_by_gender ${{\color{Grey}{(earlier\ ind118,\ ind169)}}}\$
-  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
-- _Id_: number_non_member_workers (earlier q0106):
+  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker ${{\color{Grey}{(earlier\ ind495,\ ind4203)}}}\$
+- _Id_: number_non_member_workers (${{\color{Grey}{(earlier\ q0106)}}}\$
   - _Type_: direct
-  - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
-  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
-- _Id_: total_workers (earlier ind118):
+  - _used_in_immediate_: total_workers, total_workers_by_gender ${{\color{Grey}{(earlier\ ind118,\ ind169)}}}\$
+  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker ${{\color{Grey}{(earlier\ ind495,\ ind4203)}}}\$
+- _Id_: total_workers ${{\color{Grey}{(earlier\ ind118)}}}\$
   - _Type_: direct  
-  - _Formula_: number_member_workers.all + number_non_member_workers.all (earlier total_q0105 + total_q0106)
-  - _needs_immediate_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
-  - _used_in_immediate_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
-- _Id_: total_workers_by_gender (earlier ind169)
+  - _Formula_: number_member_workers.all + number_non_member_workers.all ${{\color{Grey}{(earlier\ total_q0105\ +\ total_q0106)}}}\$
+  - _needs_immediate_: number_member_workers, number_non_member_workers ${{\color{Grey}{(earlier\ q0105,\ q0106)}}}\$
+  - _used_in_immediate_: percentage_workers_by_gender, electricity_per_worker ${{\color{Grey}{(earlier\ ind495,\ ind4203)}}}\$
+- _Id_: total_workers_by_gender ${{\color{Grey}{(earlier\ ind169)}}}\$
   - _Type_: indirect
-  - _Formula_: number_member_workers + number_non_member_workers (earlier q0105 + q0106)
-  - _needs_immediate_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
-  - _used_in_immediate_: percentage_workers_by_gender (earlier ind495)
-- _Id_: percentage_workers_by_gender (earlier ind495)
+  - _Formula_: number_member_workers + number_non_member_workers ${{\color{Grey}{(earlier\ q0105\ +\ q0106)}}}\$
+  - _needs_immediate_: number_member_workers, number_non_member_workers ${{\color{Grey}{(earlier\ q0105,\ q0106)}}}\$
+  - _used_in_immediate_: percentage_workers_by_gender ${{\color{Grey}{(earlier\ ind495)}}}\$
+- _Id_: percentage_workers_by_gender ${{\color{Grey}{(earlier\ ind495)}}}\$
   - _Type_: indirect
-  - _Formula_: total_workers_by_gender / total_workers (earlier ind169/ind118)
-  - _needs_immediate_: total_workers_by_gender, total_workers (earlier ind169, ind118)
-  - _needs_distant_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
-- _Id_: total_electricity_consumed_KWh (earlier q4202)
+  - _Formula_: total_workers_by_gender / total_workers ${{\color{Grey}{(earlier\ ind169/ind118)}}}\$
+  - _needs_immediate_: total_workers_by_gender, total_workers ${{\color{Grey}{(earlier\ ind169,\ ind118)}}}\$
+  - _needs_distant_: number_member_workers, number_non_member_workers ${{\color{Grey}{(earlier\ q0105,\ q0106)}}}\$
+- _Id_: total_electricity_consumed_KWh ${{\color{Grey}{(earlier\ q4202)}}}\$
   - _Type_: direct
-- _Id_: electricity_per_worker (earlier ind4203 -it does not exist now, but to be consistent I invented it-)
+- _Id_: electricity_per_worker ${{\color{Grey}{(earlier\ ind4203)}}}\$
   - _Type_: indirect
   - _Formula_: total_electricity_consumed_KWh / total_workers
-  - _needs_immediate_: total_electricity_consumed_KWh, total_workers (earlier q4202, ind118)
-  - _needs_distant_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
+  - _needs_immediate_: total_electricity_consumed_KWh, total_workers ${{\color{Grey}{(earlier\ q4202,\ ind118)}}}\$
+  - _needs_distant_: number_member_workers, number_non_member_workers ${{\color{Grey}{(earlier\ q0105,\ q0106)}}}\$
 
 **Constraints**
 - With regard to conditions, circular references should be avoided. E.g. the condition should not refer to the same direct indicator where the condition is being defined. Similarly, the conditions of two different direct indicators should not refer to each other.
