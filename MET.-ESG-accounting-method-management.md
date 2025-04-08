@@ -1,7 +1,5 @@
 # MET. ESG accounting method management
 
-${{\color{Grey}{\textsf{  Hi\ there\ \}}}}\$
-
 ![**MET. ESG accounting method management** process model](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/Process/ProcessMET.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FProcess%2FProcessMETsvg)
 
@@ -90,7 +88,7 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 
 For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
-- _Id_: number_member_workers <code style="color : aqua">(earlier q0105)</code> 
+- _Id_: number_member_workers ${{\color{Grey}{ (earlier\ q0105)}}}\$  
   - _Type_: direct
   - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
   - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
