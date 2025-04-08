@@ -80,32 +80,45 @@ applicable to a given organisation. The formula can use references to other indi
 - **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
 -(**validations**): Validation :arrow_upper_right:. A derived and redundant relationship to link all the validations that refer to this indicator. The indicator _Id_s are referred in the logical formula of the validation, but this relationship keeps an explicit link so they are easier to find. In the Figma prototype several fields of the validations are embedded in the screen that presents and allows editing indicators; but indicators and validations are actually separate concept (tables).
 **Relationships for either direct or indirect indicators**
-- (**used_in**): Indicator :arrow_upper_right:. This derived and redundant relationship points to the set of indirect indicators that refer to this indicator in their formulas. In other words, it points to the set of indirect indicators that use this indicator to calculate their value. In the Figma prototype, this is referred to as "Related indicators".
-- **needed**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. This is actually a derived relationship, and thus it is redundant (but useful). It is redundant because the formula already defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string, so this relationship makes the links to the operand indicators explicit in the database. Also, we should also point to the indicators that are needed by the needed indicators; whether we use this same relationship or a different one (to be able to distinguish the _immediate_ from the _distant_ needed indicators) is to be discussed. See the example below.
+- (**used_in_immediate**): Indicator :arrow_upper_right:. This derived and redundant relationship points to the set of indirect indicators that refer to this indicator in their formulas. In other words, it points to the set of indirect indicators that use this indicator to calculate their value. In the Figma prototype, this is referred to as "Related indicators".
+- (**used_in_distant**): Indicator :arrow_upper_right:. This derived and redundant relationship points to the set of indirect indicators that do not refer to this indicator in their formulas, but still use the value because, in the chain of indirect indicators that rely on other indicators, we eventually arrive at this indicator.   
+- **needs_immediate**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. It is the opposite direction to _used_in_immediate_. This derived and redundant relationship points to the set of indicators that this indirect indicator refers to in its formula. It is redundant because the formula already defines which other indicators are used to calculate the value of the indirect indicator (we refer to such indicators as operand indicators because they are used in mathematical operations to calculate the indirect indicator). However, the formula is a text string, so this relationship makes the links to the operand indicators explicit in the database. 
+- **needs_distant**: Indicator :arrow_upper_right:. Only for _Indirect indicator_. This derived and redundant relationship is similar to _needs_immediate_ but now it points to the set of indicators in the chain that this indirect indicator eventually needs, despite not referring to them in the formula.
+
 
 **Example to clarify the _used_in_ and needed _relationships_**
 For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
 - _Id_: number_member_workers (earlier q0105)
   - _Type_: direct
-  - _used_in_immediate_: total_workers, total_workers_by_gender, percentage_workers_by_gender, electricity_per_worker (earlier ind118, ind169, ind4203)
+  - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
+  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
 - _Id_: number_non_member_workers (earlier q0106):
   - _Type_: direct
-  - _used_in_: total_workers
+  - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
+  - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
 - _Id_: total_workers (earlier ind118):
   - _Type_: direct  
   - _Formula_: number_member_workers.all + number_non_member_workers.all (earlier total_q0105 + total_q0106)
+  - _needs_immediate_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
+  - _used_in_immediate_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
 - _Id_: total_workers_by_gender (earlier ind169)
   - _Type_: indirect
   - _Formula_: number_member_workers + number_non_member_workers (earlier q0105 + q0106)
+  - _needs_immediate_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
+  - _used_in_immediate_: percentage_workers_by_gender (earlier ind495)
 - _Id_: percentage_workers_by_gender (earlier ind495)
   - _Type_: indirect
   - _Formula_: total_workers_by_gender / total_workers (earlier ind169/ind118)
+  - _needs_immediate_: total_workers_by_gender, total_workers (earlier ind169, ind118)
+  - _needs_distant_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
 - _Id_: total_electricity_consumed_KWh (earlier q4202)
   - _Type_: direct
 - _Id_: electricity_per_worker (earlier ind4203 -it does not exist now, but to be consistent I invented it-)
   - _Type_: indirect
   - _Formula_: total_electricity_consumed_KWh / total_workers
+  - _needs_immediate_: total_electricity_consumed_KWh, total_workers (earlier q4202, ind118)
+  - _needs_distant_: number_member_workers, number_non_member_workers (earlier q0105, q0106)
 
 **Constraints**
 - With regard to conditions, circular references should be avoided. E.g. the condition should not refer to the same direct indicator where the condition is being defined. Similarly, the conditions of two different direct indicators should not refer to each other.
