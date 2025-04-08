@@ -64,13 +64,12 @@ not meant to edit this id. E.g. "number_member_workers". Until now, REAS has use
 equivalents” as in a value of “600” meant to be displayed as “600 Tons of CO2 equivalents”. Other examples
 are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh”
 
-**Attributes for direct indicators**
 - (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
 applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
 
 **Attributes for indirect indicators**
 - **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
-- **Category**: enumerated. `Only for _Indirect indicator_.` It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
+- **Category**: enumerated. `Only for <i>Indirect indicator</i>.` It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
   - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
     - Example: gender_ratio: formula = women_staff / (total_staff)
   - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
