@@ -87,11 +87,13 @@ applicable to a given organisation. The formula can use references to other indi
 
 
 **Example to clarify the _used_in_ and needed _relationships_**
+
 For each indicator, we just show the new mnemonic identifier _Id_, the old identifier between parentheses, the _Type_ (direct or indirect), the _Formula_ in case of indirect indicators (first using mnemonic identifiers, and then using the old indicators among parentheses), the list _used_in_, and the list _needed_.
 
-- _Id_: number_member_workers (earlier q0105)
+- _Id_: number_member_workers # (earlier q0105)
   - _Type_: direct
-  - _used_in_immediate_: total_workers, total_workers_by_gender (earlier ind118, ind169)
+  - _used_in_immediate_: total_workers, total_workers_by_gender 
+# (earlier ind118, ind169)
   - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker (earlier ind495, ind4203)
 - _Id_: number_non_member_workers (earlier q0106):
   - _Type_: direct
