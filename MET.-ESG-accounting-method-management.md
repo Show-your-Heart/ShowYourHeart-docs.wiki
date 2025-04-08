@@ -31,10 +31,17 @@ An indicator is the definition of a measure that a method requests an organisati
 not meant to edit this id. E.g. "number_member_workers". Until now, REAS has used non-mnemonic identifiers for direct indicators (a.k.a. questions; e.g. "q0105") and indirect indicators (a.k.a. indicators; e.g. "ind1"). We now propose to use mnemonic indicators that help the user quickly recall or understand what indicator the identifier refers to (e.g. "q0105" --> "number_member_workers", and "ind1" --> "total_people_by_gender"). _Id_ and _Version_ are a compound identifier of _Indicator_.
 - **Version**: text :key:. The version of the indicator. Typically it will be a year, so a number could suffice, but this is open to discussion so perhaps we need a text string. _Id_ and _Version_ are a compound identifier of _Indicator_.
 - **Name**: text. Name of the indicator. E.g. “Average salary for men”. The _Name_ should be translatable to all languages in the tool.
-- **Description**: text. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
+- (**Description**): text. A short description of the indicator. The _Description_ should be translatable to all languages in the tool.
 - :arrow_upper_right: **primarytopic**: Topic. This shows which topic the indicator is related to most strongly. It is the category under which this indicator is grouped. When downloading results of an ESG account or a campaign, from one organisation or many, related to one method or several, the tool will offer the option of structuring the indicators according to their primary topic. This relationship is mandatory.
 - :arrow_upper_right: (**secondarytopics**): Topic. This points to other topics the indicator is also considered related to. This helps when searching for indicators that are related to a category. This relationship is optional.
 - **Type**: enumerated. Whether the indicator is direct or indirect. In V1, the the terminology is "Question" and "Indicator". But in the new version V2, we refer to them as "Direct indicator" and "Indirect indicator"
+- **Category**: enumerated. Only for _Indirect indicator_. It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
+  - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
+    - Example: gender_ratio: formula = women_staff / (total_staff)
+  - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
+    - Example: gender_ratio_score: formula = IF gender_ratio < 0.15 THEN gender_ratio_score = 0 ELSE IF gender_ratio < 0.85 THEN gender_ratio_score = 10 * (gender_ratio - 0.15 ) / (0.85 - 0.15) ELSE gender_ratio_score = 10
+  - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
+    - Example: xes_social_balance_label: IF total_score > 4 THEN xes_social_balance_label = True ELSE xes_social_balance_label = False
 - **Datatype**: enumerated. The data type of the values expected for this indicator. See the table below. Note that, when the data type is _List multiple choice_, _List radiobutton_ or _List dropdown_, then the user _Governance admin_ needs to indicate what list contains the answer options (see _list_ in the subsection _Relationships_, below).
 
 % https://stackoverflow.com/questions/43591906/nested-tables-in-markdown I could use this trick to have nested tables
@@ -68,13 +75,6 @@ are “kg”, “m2”, “°C”, “days”, “MMBtu”, “points”, “KWh
 - (**Condition**): text. Only for _Direct indicator_. A logical formula (i.e. calculating a Boolean value) that determines whether the direct indicator is
 applicable to a given organisation. The formula can use references to other indicators (either direct or indirect) and to the fields requested during registration (e.g. _Primary legal entity type_). The expressiveness of conditions is equivalent to the expressiveness of indirect indicator formulas (e.g. arithmetic operations, if-then-elses). 
 - **Formula**: text. Only for _Indirect indicator_. The formula shows how an indirect indicator is calculated.
-- **Category**: enumerated. Only for _Indirect indicator_. It defines what the indicator is used for. In version V1 only _performance_ indicators are supported but several regional networks implement the other two categories in spreadsheets to evaluate organisations (e.g. XES). We enumerate the options below; for each category, we also give an example of a possible formula associated to the indicator.
-  - _performance_: it assesses how well an organisation performs on a given topic, in terms that are meaningful to the stakeholders (e.g. “gender_ratio”)
-    - Example: gender_ratio: formula = women_staff / (total_staff)
-  - _scoring_: it calculates a score based on the values of performance indicators or other scoring indicators, probably with the intention to later check whether the organisation achieves a certification level (e.g. “gender_ratio_score”). 
-    - Example: gender_ratio_score: formula = IF gender_ratio < 0.15 THEN gender_ratio_score = 0 ELSE IF gender_ratio < 0.85 THEN gender_ratio_score = 10 * (gender_ratio - 0.15 ) / (0.85 - 0.15) ELSE gender_ratio_score = 10
-  - _certification_: it is meant to determine whether the organisation has achieved a certification or label (e.g. "xes_social_balance_label").
-    - Example: xes_social_balance_label: IF total_score > 4 THEN xes_social_balance_label = True ELSE xes_social_balance_label = False
 
 **Relationships for either direct or indirect indicators**
 - :arrow_upper_right: **formulas**. The set of indirect indicators that refer to this indicator in their formulas. In the Figma prototype, this is referred to as "Related indicators".
