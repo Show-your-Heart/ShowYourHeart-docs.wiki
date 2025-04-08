@@ -94,7 +94,7 @@ For each indicator, we just show the new mnemonic identifier _Id_, the old ident
   - _used_in_immediate_: total_workers, total_workers_by_gender ${{\color{Grey}{(earlier\ ind118,\ ind169)}}}\$
   - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker ${{\color{Grey}{(earlier\ ind495,\ ind4203)}}}\$
 - _Id_: number_non_member_workers ${{\color{Grey}{(earlier\ q0106)}}}\$
-  - _Type_: direct
+  - _Type_: indirect
   - _used_in_immediate_: total_workers, total_workers_by_gender ${{\color{Grey}{(earlier\ ind118,\ ind169)}}}\$
   - _used_in_distant_: percentage_workers_by_gender, electricity_per_worker ${{\color{Grey}{(earlier\ ind495,\ ind4203)}}}\$
 - _Id_: total_workers ${{\color{Grey}{(earlier\ ind118)}}}\$
