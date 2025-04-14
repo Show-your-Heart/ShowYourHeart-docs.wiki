@@ -127,12 +127,6 @@ For each indicator, we just show the new mnemonic identifier _Id_, the old ident
 - It is only possible to create links of the type items when the indicator Datatype is sis _List multiple choice_, _List radiobutton_ or _List dropdown_.
 - With regard to formulas, circular references should be avoided. E.g. the formula should not refer to the same indirect indicator where the formula is being defined. Similarly, the formulas of two different indirect indicators should not refer to each other.
 
-## Section
-
-Survey sections can be related to a topic, but it is not mandatory.
-
-A section related to a topic can contain questions related or unrelated to that topic. In case the question is not related to the topic, we can show a small warning, but it is just merely informative.
- 
 ## ESG accounting method
 
 A specification of how ESG accounting should be performed, according to the _Network admin_s who created the method. This includes the specifications of indicators, stakeholder groups, surveys, validation rules, certification levels, etc. But a method might also include guidelines on, for example, the reporting format or on whether the results of an accounting have to be published.
@@ -160,3 +154,21 @@ Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, 
 - The network linked by _network_owner_ is included in the set of _network_users_.
 
 
+## List (incomplete)
+
+If the datatype of a direct indicator is _List multiple choice_, _List radiobutton_ or _List dropdown_, then this concept defines the list and its answer options.
+
+Pending: attributes, relationships.
+
+Improvement: conditions in answer options, to avoid having to duplicate indicators (e.g. for small companies).
+
+
+
+
+
+## Section (incomplete)
+
+Survey sections can be related to a topic, but it is not mandatory.
+
+A section related to a topic can contain questions related or unrelated to that topic. In case the question is not related to the topic, we can show a small warning, but it is just merely informative.
+ 
