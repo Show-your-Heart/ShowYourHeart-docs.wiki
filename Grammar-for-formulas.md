@@ -6,6 +6,7 @@ Several fields contain expressions need to be computed in runtime. For instance,
 
 # Xtext grammar for formulas
 
+```
 \begin{lstlisting}[language=Xtext, caption= ESGA grammar V3, backgroundcolor = \color{xtextgray}]
 
 Formula:
@@ -77,3 +78,4 @@ terminal BOOLEAN : ("true"|"false");
 terminal DOUBLE: INT "." INT;
 
 \end{lstlisting}
+```
