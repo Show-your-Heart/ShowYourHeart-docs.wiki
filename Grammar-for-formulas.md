@@ -58,17 +58,13 @@ Base:
 	( "(" expression=Expression ")" | "["referenceIndicator=[Indicator] "]" | 
 	statistic=Statistical | unarynumeric=UnaryNumeric |
 	binarynumeric=BinaryNumeric | BOOLEAN | STRING | INT | DOUBLE )
-    // We should add a constraint so that statistical functions cannot be used in conditions of validation rules
-    // In formulas indicators should not reference themselves
+        # We should add a constraint so that statistical functions cannot be used in conditions of validation rules
+        # In formulas indicators should not reference themselves
 ;
 
 enum UNARY_NUMERIC_FUNCTION: absolute="abs" | int="int" ;
-enum BINARY_NUMERIC_FUNCTION: roundup="roundUp" |
-rounddown="roundDown" | round="round" 
-| countif="countIf" ; 
-enum STATISTICAL_FUNCTION: minimum="min" 
-| maximum="max" | sum="sum" | mean="avg" 
-| mode="mode" | median="median";
+enum BINARY_NUMERIC_FUNCTION: roundup="roundUp" | rounddown="roundDown" | round="round" | countif="countIf" ; 
+enum STATISTICAL_FUNCTION: minimum="min" | maximum="max" | sum="sum" | mean="avg" | mode="mode" | median="median";
 enum SURVEYTYPE: multi="multi" | single="single" ;
 terminal BOOLEAN : ("true"|"false");
 terminal DOUBLE: INT "." INT;
@@ -83,13 +79,3 @@ terminal DOUBLE: INT "." INT;
 #  - countIf: https://support.google.com/docs/answer/3093480?hl=en-GB
 
 ```
-
-
-<pre>
-import { assign, map } from '<a href="https://www.npmjs.com/package/lodash" title="Lodash on npm">lodash</a>';
-
-<a href="https://lodash.com/docs#assign" title="assign documentation">assign</a>({ 'a': 1 }, { 'b': 2 }, { 'c': 3 });
-// → { 'a': 1, 'b': 2, 'c': 3 } 
-<a href="https://lodash.com/docs#map" title="map documentation">map</a>([1, 2, 3], function(n) { return n * 3; });
-// → [3, 6, 9] 
-</pre>
