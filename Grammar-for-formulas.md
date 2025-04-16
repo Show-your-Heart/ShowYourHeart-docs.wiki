@@ -6,7 +6,7 @@ Several fields contain expressions need to be computed in runtime. For instance,
 
 # Xtext grammar for formulas
 
-```
+``` ruby
 \begin{lstlisting}[language=Xtext, caption= ESGA grammar V3, backgroundcolor = \color{xtextgray}]
 
 Formula:
