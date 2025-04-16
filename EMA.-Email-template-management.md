@@ -17,6 +17,8 @@ Password recovery (no draft yet) | Email sent to any user who has forgotten thei
 
 ### Generic for the network
 
+These emails pre-exist in the tool. They are used during the registration of organisations (see process [ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management).
+
 **Template** | **Description**
 -- | --
 Email signature | This template defines the email signature that is included at the bottom of each and every email sent on behalf of the network.
