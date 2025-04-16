@@ -50,7 +50,7 @@ An indicator is the definition of a measure that a method requests an organisati
 | Data type (EN)  | Data type (ES) | Explanation |
 | ------------- | ------------- | ------------- |
 | Text short | Texto corto | A short string up to ??? characters |
-| Text long | Content Cell | A long string up to ??? characters |
+| Text long | Texto largo | A long string up to ??? characters |
 | Natural number | _NA in V1_ | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
 | Integer number | Entero | A positive or negative number with no decimal, including zero (e.g. 0, 1, -1, 2, -2) |
 | Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary |
