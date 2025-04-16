@@ -8,17 +8,6 @@ Several fields contain expressions need to be computed in runtime. For instance,
 
 ``` ruby
 
-<pre>
-import { assign, map } from '<a href="https://www.npmjs.com/package/lodash" title="Lodash on npm">lodash</a>';
-
-<a href="https://lodash.com/docs#assign" title="assign documentation">assign</a>({ 'a': 1 }, { 'b': 2 }, { 'c': 3 });
-// → { 'a': 1, 'b': 2, 'c': 3 } 
-<a href="https://lodash.com/docs#map" title="map documentation">map</a>([1, 2, 3], function(n) { return n * 3; });
-// → [3, 6, 9] 
-</pre>
-
-
-
 Formula:
 	statement=Statement
 ;
@@ -84,6 +73,7 @@ enum SURVEYTYPE: multi="multi" | single="single" ;
 terminal BOOLEAN : ("true"|"false");
 terminal DOUBLE: INT "." INT;
 
+
 # Explanation of some functions:
 #  - abs: https://support.google.com/docs/answer/3093459
 #  - int: https://support.google.com/docs/answer/3093490
@@ -93,3 +83,13 @@ terminal DOUBLE: INT "." INT;
 #  - countIf: https://support.google.com/docs/answer/3093480?hl=en-GB
 
 ```
+
+
+<pre>
+import { assign, map } from '<a href="https://www.npmjs.com/package/lodash" title="Lodash on npm">lodash</a>';
+
+<a href="https://lodash.com/docs#assign" title="assign documentation">assign</a>({ 'a': 1 }, { 'b': 2 }, { 'c': 3 });
+// → { 'a': 1, 'b': 2, 'c': 3 } 
+<a href="https://lodash.com/docs#map" title="map documentation">map</a>([1, 2, 3], function(n) { return n * 3; });
+// → [3, 6, 9] 
+</pre>
