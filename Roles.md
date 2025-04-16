@@ -46,6 +46,9 @@ Visitors are unregistered users of the tool. Typically they are the representati
   * Request the registration of the organisation.
   * Request a network to let them apply a method offered by that network.
 
+### Survey respondent
+
+Survey respondents are those stakeholders that belong to a stakeholder group that is targeted by an ESG accounting method survey. For instance, 
 
 ***
 Notes for V3
