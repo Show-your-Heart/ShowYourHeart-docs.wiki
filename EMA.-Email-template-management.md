@@ -17,7 +17,7 @@ Password recovery (no draft yet) | Email sent to any user who has forgotten thei
 
 ### Generic for the network
 
-These emails pre-exist in the tool. They are used during the registration of organisations (see process [ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management).
+These emails pre-exist in the tool. They are used during the registration of organisations (see process [ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management). Those templates related to methods are created by the tool, as blank templates, when a new method is created.
 
 **Template** | **Description**
 -- | --
