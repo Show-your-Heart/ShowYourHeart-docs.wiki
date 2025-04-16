@@ -7,7 +7,7 @@ Several fields contain expressions need to be computed in runtime. For instance,
 # Xtext grammar for formulas
 
 ``` ruby
-# COmment
+
 Formula:
 	statement=Statement
 ;
@@ -63,11 +63,9 @@ Base:
 ;
 
 enum UNARY_NUMERIC_FUNCTION: absolute="abs" | int="int" ;
-//abs explanation: https://support.google.com/docs/answer/3093459 , int explanation: https://support.google.com/docs/answer/3093490
 enum BINARY_NUMERIC_FUNCTION: roundup="roundUp" |
 rounddown="roundDown" | round="round" 
 | countif="countIf" ; 
-// Round up explanation: https://support.google.com/docs/answer/3093443 , round down: https://support.google.com/docs/answer/3093442 , round: https://support.google.com/docs/answer/3093440, countIf: https://support.google.com/docs/answer/3093480?hl=en-GB
 enum STATISTICAL_FUNCTION: minimum="min" 
 | maximum="max" | sum="sum" | mean="avg" 
 | mode="mode" | median="median";
@@ -75,5 +73,12 @@ enum SURVEYTYPE: multi="multi" | single="single" ;
 terminal BOOLEAN : ("true"|"false");
 terminal DOUBLE: INT "." INT;
 
+# Explanation of some functions:
+#  - abs: https://support.google.com/docs/answer/3093459
+#  - int: https://support.google.com/docs/answer/3093490
+#  - roundUp: https://support.google.com/docs/answer/3093443
+#  - roundDown: https://support.google.com/docs/answer/3093442 
+#  - round: https://support.google.com/docs/answer/3093440
+#  - countIf: https://support.google.com/docs/answer/3093480?hl=en-GB
 
 ```
