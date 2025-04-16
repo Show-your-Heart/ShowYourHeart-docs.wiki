@@ -68,7 +68,6 @@ enum BINARY_NUMERIC_FUNCTION: roundup="roundUp" |
 rounddown="roundDown" | round="round" 
 | countif="countIf" ; 
 // Round up explanation: https://support.google.com/docs/answer/3093443 , round down: https://support.google.com/docs/answer/3093442 , round: https://support.google.com/docs/answer/3093440, countIf: https://support.google.com/docs/answer/3093480?hl=en-GB
-
 enum STATISTICAL_FUNCTION: minimum="min" 
 | maximum="max" | sum="sum" | mean="avg" 
 | mode="mode" | median="median";
