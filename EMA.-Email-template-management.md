@@ -5,6 +5,8 @@ This is a simple process that just consists of the definition of several templat
 
 ## Email templates managed by the Governance admin
 
+These emails pre-exist in the tool. They are used during the registration of organisations (see process [ORG. Organisation management](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management).
+
 **Template** | **Description**
 -- | --
 Registration request ([read draft](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/EMA.-Email-template-management#registration-request)) | Email sent when a [Visitor](roles#visitor) attempts to register an organisation. See activity [ORG.01. ESG accountant attempts to register and requests using method](https://github.com/Show-your-Heart/ShowYourHeart-docs/wiki/ORG.-Organisation-management#org01-esg-accountant-attempts-to-register-and-requests-using-method).
