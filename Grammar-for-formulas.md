@@ -7,7 +7,7 @@ Several fields contain expressions need to be computed in runtime. For instance,
 # Xtext grammar for formulas
 
 ``` ruby
-
+# COmment
 Formula:
 	statement=Statement
 ;
