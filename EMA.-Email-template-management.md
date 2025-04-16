@@ -27,8 +27,9 @@ These templates are only shown to the [[Network admin|roles#network-admin]] when
 
 **Template** | **Description**
 -- | --
-Acknowledgement of survey response | (_Respuestas externas_, in version V1) When a stakeholder has responded a survey sent to them, the tool send them an email using this template, acknowledging receipt of the response and thanking them for their participation. This template is used for any multiple-stakeholder survey (i.e. there is no need to define one per survey).
 Invitation to <survey-name> survey | (_Asociativo, Laboral, Profesional, Voluntario, Impacto comunitario personas_, and _Impacto comunitario entidades_, in version V1). When a [[Network admin|roles#network-admin]] decides to invite a group of stakeholders to respond a multiple-stakeholder survey, then the tool sends them emails using these templates. These templates are dependent on the existence of such multiple-stakeholder surveys; not all ESG accounting methods have such surveys. For instance, the XES Social Balance has the folllowing suvrveys with their corresponding templates: _Asociativo, Laboral, Profesional, Voluntario_. As a result, these templates cannot be hard-coded in the tool, but be created on demand.
+Acknowledgement of survey response | (_Respuestas externas_, in version V1) When a stakeholder has responded a survey sent to them, the tool send them an email using this template, acknowledging receipt of the response and thanking them for their participation. This template is used for any multiple-stakeholder survey (i.e. there is no need to define one per survey).
+
 
 
 ### Specific to the stages of the methods offered by the network 
