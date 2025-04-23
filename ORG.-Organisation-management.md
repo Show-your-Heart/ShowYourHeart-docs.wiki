@@ -31,8 +31,7 @@ List of activities in the process
 **Notes**
 * In Show your Heart v1 (the current version), after the initial registration, the ESG accountant can access the organisational records and add more data (see [Additional registration data](#additional-registration-data) snapshot). In the new version v2 (the one we are developing now), this is not the case. Such additional information will be part of an ESG accounting method with one single-stakeholder survey, offered continuously throughout the year (not via campaigns) by the network to their members.
 
-
-**New information provided in this activity**
+### Fields
 Field | Description
 -- | --
 Name | The full name of the organisation
