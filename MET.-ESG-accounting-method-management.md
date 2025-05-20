@@ -53,7 +53,7 @@ An indicator is the definition of a measure that a method requests an organisati
 | Text long | Texto largo | A long string up to ??? characters |
 | Natural number | _NA in V1_ | A positive whole number, including zero (e.g. 0, 1, 2, 3) |
 | Integer number | Entero | A positive or negative number with no decimal, including zero (e.g. 0, 1, -1, 2, -2) |
-| Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary |
+| Integer gendered number| Género entero | An integer number that is asked for each gender: men, women, non-binary. The indicator is seen by the user-entity as a question with a three-box blank for entering the numbers. |
 | Real number | Decimal | A positive or negative number that can include decimals, including zero (e.g. 0, -2.54, 1000.33) |
 | Real gendered number| Género decimal | A real number that is asked for each gender: men, women, non-binary |
 | Yes No | Sí/No | An enumerated list that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. The options should be translatable to all languages in the tool |
