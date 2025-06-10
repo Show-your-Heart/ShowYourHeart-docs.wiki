@@ -57,16 +57,16 @@ An indicator is the definition of a measure that a method requests an organisati
 | Real number | Decimal | A positive or negative number that can include decimals, including zero (e.g. 0, -2.54, 1000.33) |
 | Real gendered number| Género decimal | A real number that is asked for each gender: men, women, non-binary |
 | Yes No | Sí/No | An enumerated list that consists of the values Yes or No; it can be rendered in the interface of the surveys as a radio button or a dropdown field. The options should be translatable to all languages in the tool |
-| Range | Rango | ??????? |
-| Weight | Peso | ??????? |
+| Range | Rango | A range list between a minimal number value and a maximal number value. Clicking this option showcases the minimal and maximal field (entering a integer number in each case).|
+| Weight | Peso | A positive number that is asked with no decimal.|
 | Date | Fecha | A date dd/mm/yyyy; it can be rendered in the interface of the surveys as a calendar component |
 | Document | Documento | A file that can be uploaded to the tool from the computer of the user |
-| List multiple choice | Lista (selección múltiple) | A user-defined enumerated list that is rendered in the interfce of the surveys as a list of checkboxes. The options should be translatable to all languages in the tool. |
+| List multiple choice | Lista (selección múltiple) | A user-defined enumerated list that is rendered in the interface of the surveys as a list of checkboxes. The options should be translatable to all languages in the tool. |
 | List radiobutton | Lista (radio) | A user-defined enumerated list that is rendered in the interfce of the surveys as a list of radiobuttons. The options should be translatable to all languages in the tool. |
 | List dropdown | Lista (desplegable) | A user-defined enumerated list that is rendered in the interfce of the surveys as a dropdown list. The options should be translatable to all languages in the tool. |
-| Literal | Literal | ??????? |
-| Sector | Sector | ??????? |
-| Group of percentages | Grupo de porcentajes | ??????? |
+| Literal | Literal | A question with no answer for the end-user. It showcases only the question (it's used as an explanation of some sort for the organization of the method). |
+| Sector | Sector | A user-defined enumerated list that is rendered in the interface of the surveys as a list of checkboxes (we need to talk with the User-group if we want to keep this feature). |
+| Group of percentages | Grupo de porcentajes | A user-defined enumerated list that is rendered in the interface of the surveys as a list of checkboxes (we need to talk with the User-group if we want to keep this feature). |
 
 - (**PreUnit**): Unit :arrow_upper_right:. A unit that is placed as a prefix when displaying the value of this indicator. E.g. “C” as in a value of “12.50” meant to be displayed as “C 12.50.” Another example is “$”. PreUnits and PostUnits can be defined by the Governance admin; while we could have a separate screen to manage the units, perhaps a better option is using a an editable dropdown list (it offers available options while leting the user create a new option).
 - (**PostUnit**): Unit :arrow_upper_right:. A unit that is placed as a suffix when displaying the value of this indicator. E.g. “Tons of CO2
