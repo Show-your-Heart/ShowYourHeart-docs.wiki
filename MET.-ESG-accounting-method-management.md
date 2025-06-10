@@ -135,7 +135,7 @@ Examples of ESG accounting methods used within REAS are the Social Audit of REAS
 
 Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, sustainability reporting.
 
-**Fields**
+**Add/Edit method Field**
 
 - **Id**: text :key:. It is an identifier of the method. E.g. "XES_social_balance".
 - **Name**: text. The name of the method. E.g. "XES Social Balance" and "Balance Social de la XES". It should be translatable to all languages of the tool.
@@ -154,6 +154,16 @@ Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, 
 - **MethodDocumentation**: File. A PDF document describing how to apply the method. For the moment, we can do fine with a single document in a single language. In the future, it should be possible to have more than one file, each in a different language.
 - **Active**: Boolean. It indicates whether the method is in use and thus should be available to _Visitor_s and _ESG accountant_s so they can request networks to support them in applying it.
 - **External surveys**: An list of all of the _External survey_ created that can be added to the method. For instance, add the "Workers survey" to the Social Balance of XES.
+
+**General Survey Field**
+
+- **Add section**: text. When added asks for the name of the section with the translation in the available languages. The sections can be edited and moved up or down.
+- **Add subsection**: text. When added asks for the name of the subsection with the translation in the available languages. The subsections can be edited and moved up or down.
+- **Add indicator**: _Indicator ID_ and _Indicator text_, chosen by a list that shows from the _Indicators list_ previously added. When an indicator is used, it is not shown available after. For _indirect indicators_, there is the option to hide the indicator from the method seen by the entity user.
+
+**Documentation Field**
+
+- **Add new**: Document. Adds an optional document generation by the _network admin_ of the method for each Status of the method. E.g: a Results csv document when the Technical data is validated; a Label when the Criteria data is validated.
 
 **Constraints**
 
