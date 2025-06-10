@@ -146,8 +146,14 @@ Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, 
 - **UnitOfAnalysis**: enumerated. It indicated whether the method is intended to measure the impact of organisations or projects. So, possible values are:
   - _organisation_: When the method assesses the impact of organisations. E.g. this is the case of the Social Balance of XES or the Social Audit of REAS Euskadi.
   - _project_:  When the method assesses the impact of projects. E.g. this is the case of the Communitary Balance of XES.
+  - _external survey_:  When the method assesses an external valuation of the entity, typically by members of the said entity (workers, volunteers, partners etc.). E.g. this is the case of the Workplace survey of the XES Balance.
+- **Indicators list**: A list of all existing _indicators _(direct and indirect) to add to the list of the indicators that will be used on the method.
+- **Which entities does it apply to**: A condition field to choose the legal form that applies the method. E.g:_ Primary legal entity type._, _Secondary legal entity type_. For instance: this method will only be seen by cooperative entities.
+- **Geographical area**: A condition field to choose the geographical scope of the method.
+- **Sectors**: A condition field to choose the _Sector _scope of the method. E.g: _Primary sector type_, _Secondary sector type_.
 - **MethodDocumentation**: File. A PDF document describing how to apply the method. For the moment, we can do fine with a single document in a single language. In the future, it should be possible to have more than one file, each in a different language.
 - **Active**: Boolean. It indicates whether the method is in use and thus should be available to _Visitor_s and _ESG accountant_s so they can request networks to support them in applying it.
+- **External surveys**: An list of all of the _External survey_ created that can be added to the method. For instance, add the "Workers survey" to the Social Balance of XES.
 
 **Constraints**
 
