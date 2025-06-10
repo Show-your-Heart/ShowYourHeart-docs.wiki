@@ -174,7 +174,15 @@ Equivalent terms: non-financial reporting, integrated reporting, CSR reporting, 
 
 If the datatype of a direct indicator is _List multiple choice_, _List radiobutton_ or _List dropdown_, then this concept defines the list and its answer options.
 
-Pending: attributes, relationships.
+**Attributes when Add new list:**
+
+- **Title**: Text. ID identificator of the new list. This _Title _will be used when searching for a list when datatype of an _indicator _is _List multiple choice_, _List radiobutton_ or _List dropdown_.
+- **Enable "Others" response**: Boolean. It indicates whether the list has an "Other" answer enabled. If enabled, this question will have automatically an extra text field for "Others" answer.
+- **Formula**: text. The formula shows how a possible conditional of the answer is calculated. For example: only show the answer option if q1101 < 1 (meaning: number of workers < 1).
+- **Value**: Integer number. Used for the formulas of _indirect indicators_. Each answer can have a value, and "Others" value is always 0.
+- **Text**: Boolean. It indicates whether the option list is active or not (it is used to not use an answer already created without deleting it).
+
+Pending: relationships.
 
 Improvement: conditions in answer options, to avoid having to duplicate indicators (e.g. for small companies).
 
