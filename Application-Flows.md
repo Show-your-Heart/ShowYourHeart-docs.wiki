@@ -1,4 +1,5 @@
-Core data (gov admin)
+## Core data (gov admin)
+
 * Edit networks
 * Edit legal entity types
 * Edit users
@@ -6,7 +7,7 @@ Core data (gov admin)
 * Edit email templates
 
 
-Methods (gov admin)
+## Methods (gov admin)
 
 * Create/edit indicators
 * Create/edit topics
@@ -16,20 +17,19 @@ Methods (gov admin)
 
 Try creation flow. There is a preview button to visualize the user form.
 
-
-Users 
+## Users 
 
 * Register new user 
 * Edit user data 
 * Edit organization data 
 
     
-Entities & Projects (gov admin)
+## Entities & Projects (gov admin)
 
 * Edit entities data
 
 
-Features (newtwork & gov admin)
+## Features (newtwork & gov admin)
 
-* Edit entity balance
-* Review aggregate entities balances (download)
+* ~Edit entity balance~
+* ~Review aggregate entities balances (download)~
