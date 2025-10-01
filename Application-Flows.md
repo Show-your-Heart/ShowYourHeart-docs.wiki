@@ -27,10 +27,14 @@ Methods (gov admin)
 Try creation flow. There is a preview button to visualize the user form.
 
 
-Users
-    Register new user
-    Edit user data
-    Edit organization data
+Users 
+
+    Register new user 
+
+    Edit user data 
+
+    Edit organization data 
+
     
 Entities & Projects (gov admin)
 
