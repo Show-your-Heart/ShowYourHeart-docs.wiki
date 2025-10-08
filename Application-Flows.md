@@ -25,8 +25,8 @@ Try creation flow. There is a preview button to visualize the user form.
 3. Fill the form and send it "Submit registration request"
 
 
-* Edit user data 
-* Edit organization data 
+### Edit user data 
+### Edit organization data 
 
     
 ## Entities & Projects (gov admin)
