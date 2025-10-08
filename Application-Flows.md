@@ -19,7 +19,12 @@ Try creation flow. There is a preview button to visualize the user form.
 
 ## Users 
 
-* Register new user 
+### Create new account
+1. Home page
+2. Click create account 
+3. Fill the form and send it "Submit registration request"
+
+
 * Edit user data 
 * Edit organization data 
 
