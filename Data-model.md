@@ -14,6 +14,7 @@ Herein, we specify using diagrams and text, the data elements and relationships 
 
 ![openESEA metamodel v4](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEA-metamodel-v4.svg?)
 [Edit model in draw.io](https://app.diagrams.net/#HShow-your-Heart%2FShowYourHeart-docs%2Fmain%2FopenESEA-metamodel-v4.svg)
+
 Find [here](https://github.com/Show-your-Heart/ShowYourHeart-docs/blob/main/openESEAmodeldoc.pdf) the documentation of each class, attribute and relationship
 
 ## Current database of Show your Heart v1
