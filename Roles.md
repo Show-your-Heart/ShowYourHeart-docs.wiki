@@ -1,5 +1,11 @@
 These are roles that users can have. Each role represents an organisation and has related functionality:
 
+### Superadmin
+
+A Superadmin is the equivalent of a root administrator; i.e it represents a user with complete permissions.
+
+There can be one or several Governance admins. We need to agree whether there will be one Superadmin for the whole Show your Heart or one per technological partner.
+
 ### Governance admin
 
 Governance admins work for the governing organisation (i.e. their _Organisation_ is "Show your Heart"). 
